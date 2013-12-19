@@ -2,6 +2,9 @@ This page details all the change in the **next** branch against the **master** b
 
 The **next** branch will become _next version_. Gradually, we will merge it to the **master** branch when it is stable enough.
 
+NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
+
+<br>
 - Mips: now we support friendly register names
 
 - ARM: now we support friendly alias register names
