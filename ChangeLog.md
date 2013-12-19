@@ -8,9 +8,9 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - Dynamically change engine's mode at run-time
 
-  In 1.0 we specify the engine's mode with cs_open() and then we cannot change the mode. I have added a new CS_OPT_MODE option, so that now we can change engine's mode at run-time. 
+  In 1.0 we specify the engine's mode with cs_open() and from then on we cannot change the mode. I have added a new CS_OPT_MODE option, so that now we can change engine's mode at run-time. 
   
-  This is useful because sometime we need to change disasm mode at run-time, for example with Arm, where we want to switch between Arm & Thumb mode without having to create a new engine. Below sample code (in Python) proves the idea:
+  This is useful for example with Arm, where we want to switch between Arm & Thumb mode without having to create a new engine. This also happens with X86, where we might want to switch back and forth between protected-mode code & real-mode code. Below sample code (in Python) proves how this new CS_OPT_MODE works:
 
 
         md = Cs(CS_ARCH_ARM, CS_MODE_ARM)
