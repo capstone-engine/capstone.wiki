@@ -6,6 +6,10 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 - Mips: now we support friendly register names
+  Thanks to this, instead of output as:
+    `sub r12, r11, 0x14`
+  We now have output as:
+     `sub ip, fp, 20`
 
 - ARM: now we support friendly alias register names
 
