@@ -5,11 +5,11 @@ The **next** branch will become _next version_. Gradually, we will merge it to t
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
-- Mips: now we support friendly register names
+- Mips: support friendly register names
 
   Thanks to this, instead of output as `srl $2, $1, 0x1f`, now we have `srl $v0, $at, 0x1f`
 
-- ARM: now we support friendly alias register names
+- ARM: support friendly alias register names
 
   Thanks to this, instead of output as `sub r12, r11, 0x14`, now we have `sub ip, fp, 20`
 
