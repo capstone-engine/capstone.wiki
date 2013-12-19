@@ -6,12 +6,12 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 - Mips: now we support friendly register names
-  Thanks to this, instead of output as:
-    `sub r12, r11, 0x14`
-  We now have output as:
-     `sub ip, fp, 20`
+
+  Thanks to this, instead of output as `srl $2, $1, 0x1f`, now we have `srl $v0, $at, 0x1f`
 
 - ARM: now we support friendly alias register names
+
+  Thanks to this, instead of output as `sub r12, r11, 0x14`, now we have `sub ip, fp, 20`
 
 ----
 To checkout **next** branch, simply do this:
