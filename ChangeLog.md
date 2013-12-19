@@ -11,7 +11,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - ARM: support friendly alias register names
 
-  Thanks to this, instead of output as `sub r12, r11, 0x14`, now we have `sub ip, fp, 20`
+  Thanks to this, instead of output as `sub r12, r11, 0x14`, now we have `sub ip, fp, 0x14`
 
 ----
 To checkout **next** branch, simply do this:
