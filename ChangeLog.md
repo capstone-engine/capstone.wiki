@@ -13,11 +13,16 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
   This is useful because sometime we need to change disasm mode at run-time, for example with Arm, where we want to switch between Arm & Thumb mode without having to create a new engine. Below sample code (in Python) proves the idea:
 
 
-    md = Cs(CS_ARCH_ARM, CS_MODE_ARM)
+    `md = Cs(CS_ARCH_ARM, CS_MODE_ARM)`
+
     # from now on disasm Arm code ....
-    md.mode = CS_MODE_THUMB
+
+    `md.mode = CS_MODE_THUMB`
+
     # from now on disasm Thumb code ....
-    md.mode = CS_MODE_ARM
+
+    `md.mode = CS_MODE_ARM`
+
     # switch back to Arm code again
 
 
