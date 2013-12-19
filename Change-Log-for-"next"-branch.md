@@ -1,6 +1,6 @@
 This page details all the change in the **next** branch against the **master** branch.
 
-The **next** branch will be merged to the **master** branch when it is stable enough, and enters next version.
+The **next** branch will become _next version_. Gradually, we will merge it to the **master** branch when it is stable enough.
 
 - Mips: now we support friendly register names
 
