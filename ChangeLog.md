@@ -9,13 +9,14 @@ The **next** branch will be merged to the **master** branch when it is stable en
 ----
 To checkout **next** branch, simply do this:
 
-$ git pull
-$ git checkout next
+_$ git pull_
+
+_$ git checkout next_
 
 Then make sure to compile and install new code:
 
-$ make clean; make; sudo make install
+_$ make clean; make; sudo make install_
 
 If you want to get back to **master** branch, do:
 
-$ git checkout master
+_$ git checkout master_
