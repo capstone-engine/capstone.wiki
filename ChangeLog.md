@@ -5,6 +5,23 @@ The **next** branch will become _next version_. Gradually, we will merge changes
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
+
+- Change engine's mode at run-time
+
+  In 1.0 we specify the engine's mode with cs_open() and then we cannot change the mode. I have added a new CS_OPT_MODE option, so that now we can change engine's mode at run-time. 
+  
+  This is useful because sometime we need to change disasm mode at run-time, for example with Arm, where we want to switch between Arm & Thumb mode without having to create a new engine. Below sample code (in Python) proves the idea:
+
+
+    md = Cs(CS_ARCH_ARM, CS_MODE_ARM)
+    # from now on disasm Arm code ....
+    md.mode = CS_MODE_THUMB
+    # from now on disasm Thumb code ....
+    md.mode = CS_MODE_ARM
+    # switch back to Arm code again
+
+
+
 - Mips: support friendly register names
 
   Thanks to this, instead of output as `srl $2, $1, 0x1f`, now we have `srl $v0, $at, 0x1f`
