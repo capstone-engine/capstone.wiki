@@ -10,6 +10,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
   
   Before this, *libcapstone.so* was about **5.6MB**. Now it is only **3.2MB**
 
+<br>
 - Dynamically change engine's mode at run-time
 
   In 1.0 version we specify the engine's mode with *cs_open()* and from then on we cannot change the mode. I have added a new **CS_OPT_MODE** option, so that now we can change engine's mode at run-time. 
@@ -36,11 +37,12 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
         // switch back to Arm code again
 
 
-
+<br>
 - Mips: support friendly register names
 
   Thanks to this, instead of output as `srl $2, $1, 0x1f`, now we have `srl $v0, $at, 0x1f`
 
+<br>
 - ARM: support friendly alias register names
 
   Thanks to this, instead of output as `sub r12, r11, 0x14`, now we have `sub ip, fp, 0x14`
