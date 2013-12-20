@@ -7,7 +7,8 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 <br>
 
 - Some small changes was made in internal structures but managed to make library size significantly smaller: around 40%.
-  Before this, libcapstone.so was about 5.6MB. Now it is only 3.2MB
+  
+  Before this, *libcapstone.so* was about **5.6MB**. Now it is only **3.2MB**
 
 - Dynamically change engine's mode at run-time
 
