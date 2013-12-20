@@ -32,14 +32,16 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 ----
 To checkout **next** branch, simply do this:
 
-_$ git pull_
+    $ git pull
 
-_$ git checkout next_
+    $ git checkout next
 
 Then make sure to compile and install new code:
 
-_$ make clean; make; sudo make install_
+    $ make clean
+    $ make
+    $ sudo make install
 
 If you want to get back to **master** branch, do:
 
-_$ git checkout master_
+    $ git checkout master
