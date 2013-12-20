@@ -33,7 +33,6 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 To checkout **next** branch, simply do this:
 
     $ git pull
-
     $ git checkout next
 
 Then make sure to compile and install new code:
