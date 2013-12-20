@@ -28,7 +28,6 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
   Sample C code will be like this:
 
-
         cs_open(CS_ARCH_ARM, CS_MODE_ARM, &handle);
         // from now on disasm Arm code ....
         cs_option(hd, CS_OPT_MODE, CS_MODE_THUMB)
