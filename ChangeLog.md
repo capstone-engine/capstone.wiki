@@ -6,7 +6,21 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- cs_version() is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current version is newer than a particular version, like below (C code):
+- New API added: cs_support() can be used to check if this lib supports a particular arch, like below:
+
+        if (cs_support(CS_ARCH_ARM64)) {
+             // so this library supports ARM64
+        }
+
+ In case if you want to check if this lib supports all archs, uses newly added CS_ARCH_ALL instead:
+
+        if (cs_support(CS_ARCH_ALL)) {
+             // cool, this library supports everything: ARM+ARM64+MIPS+X86
+        }
+
+<br>
+
+- API change: cs_version() is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current version is not older than **1.1** like below (C code):
 
         // check if this version is newer than 1.1
         if (cs_version(&major, &minor) > 0x0101) {
@@ -16,6 +30,8 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 <br>
 
 - User now can choose which archs to be supported by modifying **config.mk** file before compiling/installing. This is handy when you want to make the library small to be embedded into your projects.
+
+ By default, we still compile all archs like before.
 
 <br>
 
