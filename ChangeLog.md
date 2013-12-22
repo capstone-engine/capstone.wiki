@@ -6,6 +6,19 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
+- cs_version() is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current version is newer than a particular version, like below (C code):
+
+    // check if this version is newer than 1.1
+    if (cs_version(&major, &minor) > 0x0101) {
+        // do something
+    }
+
+<br>
+
+- User now can choose which archs to be supported by modifying **config.mk** file before compiling/installing. This is handy when you want to make the library small to be embedded into your projects.
+
+<br>
+
 - Some small changes was made in internal structures but managed to make library size significantly smaller: around 40%.
   
   Before this, *libcapstone.so* was about **5.6MB**. Now it is only **3.2MB**
