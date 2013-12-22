@@ -8,10 +8,10 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - cs_version() is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current version is newer than a particular version, like below (C code):
 
-    // check if this version is newer than 1.1
-    if (cs_version(&major, &minor) > 0x0101) {
-        // do something
-    }
+        // check if this version is newer than 1.1
+        if (cs_version(&major, &minor) > 0x0101) {
+            // do something
+        }
 
 <br>
 
