@@ -12,7 +12,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
              // so this library supports ARM64
         }
 
- In case you want to check if this lib supports all archs, uses newly added **CS_ARCH_ALL** instead:
+ In case you want to check if this lib supports all archs, use the newly added **CS_ARCH_ALL** instead:
 
         if (cs_support(CS_ARCH_ALL)) {
              // cool, this library supports everything: ARM+ARM64+MIPS+X86
