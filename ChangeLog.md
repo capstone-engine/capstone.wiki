@@ -29,7 +29,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- User now can choose which archs to be supported by modifying **config.mk** file before compiling/installing. This is handy when you want to make the library small to be embedded into your projects.
+- User now can choose which archs to be supported by modifying **config.mk** file before compiling/installing. This is handy when you want to make the library smaller, so you can embed libcapstone into your projects.
 
  By default, we still compile all archs like before.
 
