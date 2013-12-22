@@ -6,7 +6,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- New API added: cs_support() can be used to check if this lib supports a particular arch, like below:
+- New API added: **cs_support()** can be used to check if this lib supports a particular arch, like below:
 
         if (cs_support(CS_ARCH_ARM64)) {
              // so this library supports ARM64
@@ -20,7 +20,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- API change: cs_version() is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current version is not older than **1.1** like below (C code):
+- API change: **cs_version()** is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current version is not older than **1.1** like below (C code):
 
         // check if this version is newer than 1.1
         if (cs_version(&major, &minor) > 0x0101) {
