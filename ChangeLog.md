@@ -22,8 +22,16 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - API change: **cs_version()** is not a **void** function anymore, but return combined version which encodes both major & minor versions. Thanks to this, now we can check if current API version is at least from **1.1** or newer, like below (C code):
 
-        // check if this version is newer than 1.1
+        // check if this version is not older than 1.1
         if (cs_version(&major, &minor) >= 0x0101) {
+            // do something
+        }
+
+
+ In case all you need is the returned combined version, set both arguments of *cs_version()* to NULL:
+
+        // check if this version is not older than 1.1
+        if (cs_version(NULL, NULL) >= 0x0101) {
             // do something
         }
 
