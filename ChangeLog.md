@@ -44,6 +44,9 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
  By default, we still compile all archs like before.
 
+ See file *COMPILE* for updated information on how to compile with *config.mk*
+
+
 <br>
 
 - Some small changes was made in internal structures but managed to make library size significantly smaller: around 40%.
