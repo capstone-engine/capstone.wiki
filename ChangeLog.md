@@ -8,32 +8,39 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - New API added: **cs_support()** can be used to check if this lib supports a particular arch, like below:
 
+```c
         if (cs_support(CS_ARCH_ARM64)) {
              // so this library supports ARM64
         }
+```
 
  In case you want to check if this lib supports all archs, use the newly added **CS_ARCH_ALL** instead:
 
+```c
         if (cs_support(CS_ARCH_ALL)) {
              // cool, this library supports everything: ARM+ARM64+MIPS+X86
         }
+```
 
 <br>
 
 - Added a new API: **cs_version_ex()**, which is similar to *cs_version()*, but also returns combined version which encodes both major & minor versions. Thanks to this, now we can check if current API version is at least from **1.1** or newer, like below (C code):
 
+```c
         // check if this version is not older than 1.1
         if (cs_version_ex(&major, &minor) >= 0x0101) {
             // do something
         }
-
+```
 
  In case all you need is the returned combined version, set both arguments of *cs_version_ex()* to NULL:
 
+```c
         // check if this version is not older than 1.1
         if (cs_version_ex(NULL, NULL) >= 0x0101) {
             // do something
         }
+```
 
  Since *cs_version_ex()* provides all functionality of *cs_version()*, so it is recommended. *cs_version()* is kept for compatibility only.
 
@@ -73,13 +80,14 @@ md.mode = CS_MODE_ARM
 
   Sample C code will be like this:
 
+```c
         cs_open(CS_ARCH_ARM, CS_MODE_ARM, &handle);
         // from now on disasm Arm code ....
         cs_option(handle, CS_OPT_MODE, CS_MODE_THUMB)
         // from now on disasm Thumb code ....
         cs_option(handle, CS_OPT_MODE, CS_MODE_ARM)
         // switch back to Arm code again
-
+```
 
 <br>
 - Mips: support friendly register names
@@ -113,4 +121,6 @@ Then make sure to compile and install new code:
 
 If you want to get back to **master** branch, do:
 
+```bash
     $ git checkout master
+```
