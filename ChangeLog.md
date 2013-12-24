@@ -119,7 +119,13 @@ Then make sure to compile and install new code:
     $ sudo make install
 ```
 
-If you want to get back to **master** branch, do:
+The *next* branch is frequently updated, so make sure to get the latest code with:
+
+```bash
+    $ git pull origin next
+```
+
+Any time you want to get back to **master** branch, do:
 
 ```bash
     $ git checkout master
