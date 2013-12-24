@@ -70,12 +70,12 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
   Below sample code (in Python) proves how this new *CS_OPT_MODE* works (you dont see *CS_OPT_MODE* here since it is hidden behind Python setter):
 
 ```python
-md = Cs(CS_ARCH_ARM, CS_MODE_ARM)
-# from now on disasm Arm code ....
-md.mode = CS_MODE_THUMB
-# from now on disasm Thumb code ....
-md.mode = CS_MODE_ARM
-# switch back to Arm code again
+    md = Cs(CS_ARCH_ARM, CS_MODE_ARM)
+    # from now on disasm Arm code ....
+    md.mode = CS_MODE_THUMB
+    # from now on disasm Thumb code ....
+    md.mode = CS_MODE_ARM
+    # switch back to Arm code again
 ```
 
   Sample C code will be like this:
