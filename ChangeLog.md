@@ -119,7 +119,7 @@ Then make sure to compile and install new code:
     $ sudo make install
 ```
 
-The *next* branch is frequently updated, so make sure to get the latest code with:
+The *next* branch is frequently updated, so make sure to always get the latest code with:
 
 ```bash
     $ git pull origin next
