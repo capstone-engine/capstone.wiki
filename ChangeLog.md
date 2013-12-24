@@ -98,14 +98,18 @@ md.mode = CS_MODE_ARM
 
 To checkout **next** branch, simply do this:
 
+```bash
     $ git pull
     $ git checkout next
+```
 
 Then make sure to compile and install new code:
 
+```bash
     $ make clean
     $ make
     $ sudo make install
+```
 
 If you want to get back to **master** branch, do:
 
