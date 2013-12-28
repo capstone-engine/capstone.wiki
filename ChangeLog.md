@@ -1,6 +1,6 @@
 This page details all the changes in the **next** branch, against the **master** branch.
 
-The **next** branch will become _next version_. Gradually, we will merge changes to the **master** branch when they are stable enough.
+The **next** branch will become _next version_, and will be merged into the **master** branch when next version is released.
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
