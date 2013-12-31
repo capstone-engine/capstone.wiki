@@ -6,7 +6,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- For information of structure cs_insn, all the fields that are only available when CS_OPT_DETAIL is set to CS_OPT_ON now must be access through newly added **detail** pointer. The list of these fields are *regs_read*, *regs_read_count*, *regs_write*, *regs_write_count*, *groups*, *groups_count* and union fields *arm*, *arm64*, *mips* & *x86*.
+- For information of structure **cs_insn**, all the fields that are only available when CS_OPT_DETAIL is set to CS_OPT_ON now must be access through newly added **detail** *pointer*. The list of these fields are *regs_read*, *regs_read_count*, *regs_write*, *regs_write_count*, *groups*, *groups_count* and also union fields *arm*, *arm64*, *mips* & *x86*.
 
 
  For example, if before your code access to *regs_read_count* like:
