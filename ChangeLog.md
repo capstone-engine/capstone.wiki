@@ -24,26 +24,23 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- Added a new API: **cs_version_ex()**, which is similar to *cs_version()*, but also returns combined version which encodes both major & minor versions. Thanks to this, now we can check if current API version is at least from **1.1** or newer, like below (C code):
+- Change API: **cs_version()** now returns combined version which encodes both major & minor versions. Thanks to this, now we can check if current API version is at least from **1.1** or newer, like below (C code):
 
 ```c
         // check if this version is not older than 1.1
-        if (cs_version_ex(&major, &minor) >= 0x0101) {
+        if (cs_version(&major, &minor) >= 0x0101) {
             // do something
         }
 ```
 
- In case all you need is the returned combined version, set both arguments of *cs_version_ex()* to NULL:
+ In case all you need is the returned combined version, set both arguments of *cs_version()* to NULL:
 
 ```c
         // check if this version is not older than 1.1
-        if (cs_version_ex(NULL, NULL) >= 0x0101) {
+        if (cs_version(NULL, NULL) >= 0x0101) {
             // do something
         }
 ```
-
- Since *cs_version_ex()* provides all functionality of *cs_version()*, so it is recommended. *cs_version()* is kept for compatibility only.
-
 
 <br>
 
