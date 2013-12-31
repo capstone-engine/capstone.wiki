@@ -6,6 +6,26 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
+- For information of structure cs_insn, all the fields that are only available when CS_OPT_DETAIL is set to CS_OPT_ON now must be access through newly added **detail** pointer. The list of these fields are *regs_read*, *regs_read_count*, *regs_write*, *regs_write_count*, *groups*, *groups_count* and union fields *arm*, *arm64*, *mips* & *x86*.
+
+
+ For example, if before your code access to *regs_read_count* like:
+
+```c
+        if (insn.regs_read_count > 0)
+```
+
+  Then now your code must be rewritten as below to access the same field through the *detail* pointer:
+
+```c
+        if (insn.detail->regs_read_count > 0)
+```
+
+
+  NOTE: You only need to care about this change if you write *C program*, but all of these changes are hidden away in all the bindings (Python, Ruby, Java, etc), so your code written with these bindings need absolutely no change.
+
+<br>
+
 - New API added: **cs_support()** can be used to check if this lib supports a particular arch, like below:
 
 ```c
