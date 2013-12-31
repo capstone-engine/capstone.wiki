@@ -26,7 +26,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 ```
 
 <br>
-  **NOTE**: You only need to care about this change if you write *C program*, but all of these changes are *hidden away* in all the bindings (Python, Ruby, Java, etc), so your code written with these bindings need absolutely *no change*.
+    **NOTE**: You only need to care about this change if you write *C program*, but all of these changes are *hidden away* in all the bindings (Python, Ruby, Java, etc), so your code written with these bindings need absolutely *no change*.
 
 <br>
 
