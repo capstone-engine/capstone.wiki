@@ -21,8 +21,8 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
         if (insn.detail->regs_read_count > 0)
 ```
 
-
-  NOTE: You only need to care about this change if you write *C program*, but all of these changes are hidden away in all the bindings (Python, Ruby, Java, etc), so your code written with these bindings need absolutely no change.
+<br>
+  **NOTE**: You only need to care about this change if you write *C program*, but all of these changes are *hidden away* in all the bindings (Python, Ruby, Java, etc), so your code written with these bindings need absolutely *no change*.
 
 <br>
 
