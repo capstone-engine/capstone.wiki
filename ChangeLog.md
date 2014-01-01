@@ -5,6 +5,9 @@ The **next** branch will become _next version_, and will be merged into the **ma
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
+- Fixed some installation issues for Gentoo.
+
+<br>
 
 - **Python binding**: *cs_disasm_quick()* & *Cs.disasm()* now use **generator** (rather than a list) to return the disassembled instructions. This is to improve the performance, and reduce memory usage for Python code.
 
