@@ -5,7 +5,7 @@ The **next** branch will become _next version_, and will be merged into the **ma
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
-- **PowerPC* architecture is supported. So Capstone can disassemble 5 archs now: Arm, Arm64, Mips, PPC & X86.
+- **PowerPC** architecture is supported. So Capstone can disassemble 5 archs now: Arm, Arm64, Mips, PPC & X86.
 
 
 <br>
