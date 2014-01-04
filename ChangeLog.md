@@ -5,6 +5,10 @@ The **next** branch will become _next version_, and will be merged into the **ma
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
+- **PowerPC* architecture is supported. So Capstone can disassemble 5 archs now: Arm, Arm64, Mips, PPC & X86.
+
+
+<br>
 - New API **cs_strerror(errno)** returns a string describing error code given in its only argument. This API should get the error code from the output of *cs_errno()*, and behaves similarly to the POSIX's *strerror()*.
 
 
