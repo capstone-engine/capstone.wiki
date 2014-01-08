@@ -9,7 +9,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 - The **detail** option is **OFF** by default now. So you need to explicitly turn it ON if you need detail information.
 
 <br>
-- New option CS_OPT_MEMSETUP let you specify your own functions for dynamically memory management used internally by Capstone. By default, we just use system's functions: malloc(), calloc(), realloc() & free().
+- New option **CS_OPT_MEM** let you specify your own functions for dynamically memory management used internally by Capstone. By default, we just use system's functions: malloc(), calloc(), realloc() & free().
 
 <br>
 - **PowerPC** architecture is supported. So Capstone can disassemble 5 archs now: Arm, Arm64, Mips, PPC & X86.
