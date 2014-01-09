@@ -5,7 +5,7 @@ The **next** branch will become _next version_, and will be merged into the **ma
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
-- Big-endian support for Arm has been added.
+- **Big-endian** support for *Arm* & *Arm64* has been added.
 
 <br>
 - The **detail** option is **OFF** by default now. So you need to explicitly turn it *ON* if you need detail information.
