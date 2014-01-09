@@ -4,9 +4,11 @@ The **next** branch will become _next version_, and will be merged into the **ma
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
+<br>
+- Big-endian support for Arm has been added.
 
 <br>
-- The **detail** option is **OFF** by default now. So you need to explicitly turn it ON if you need detail information.
+- The **detail** option is **OFF** by default now. So you need to explicitly turn it *ON* if you need detail information.
 
 <br>
 - New option **CS_OPT_MEM** let you specify your own functions for dynamically memory management used internally by Capstone. By default, we just use system's functions: malloc(), calloc(), realloc() & free().
