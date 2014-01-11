@@ -1,6 +1,4 @@
-This page details all the changes in the **next** branch, against the **master** branch.
-
-The **next** branch will become _next version_, and will be merged into the **master** branch when next version is released.
+This page details all the changes in the **next** branch, against the **master** branch. This *next* branch will become _next version_, and will be merged into the *master* branch when next version is released.
 
 The latest *next* code can be directly retrieved from [https://github.com/aquynh/capstone/archive/next.zip](https://github.com/aquynh/capstone/archive/next.zip), or via git - see instructions at the bottom of this page.
 
