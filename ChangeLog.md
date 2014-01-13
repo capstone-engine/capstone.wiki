@@ -6,6 +6,21 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 <br>
+
+- Python binding now supports Cython compiler, which significantly improves the performance. Some benchmarks  report that this is 30% faster than pure Python binding. The exact number depends on cases and running platforms, however.
+
+    To install this Cython binding, Cython must be installed, recommended via `pip` or `easy_install`.
+
+
+```bash
+$ sudo pip install cython
+$ cd bindings/python
+$ sudo make install_cython
+```
+
+The benchmark tool can be found in `suite/benchmark.py`
+
+<br>
 - **Big-endian** support for *Arm* & *Arm64* has been added.
 
 <br>
