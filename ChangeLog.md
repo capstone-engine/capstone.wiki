@@ -24,7 +24,9 @@ The benchmark tool can be found in `suite/benchmark.py`
 - **Big-endian** support for *Arm* & *Arm64* has been added.
 
 <br>
-- The **detail** option is **OFF** by default now. So you need to explicitly turn it *ON* if you need detail information. See [http://capstone-engine.org/documentation.html](http://capstone-engine.org/documentation.html), or sample code in main repo (test\*.c for C code, test\*.py for Python, Test\*.java for Java) for how to do that.
+- The **detail** option is **OFF** by default now. So you need to explicitly turn it *ON* if you need detail information. 
+
+  See [http://capstone-engine.org/documentation.html](http://capstone-engine.org/documentation.html), or sample code in main repo (test\*.c for C code, test\*.py for Python, Test\*.java for Java) for how to do that.
 
 <br>
 - New option **CS_OPT_MEM** let you specify your own functions for dynamically memory management used internally by Capstone. By default, we just use system's functions: malloc(), calloc(), realloc() & free().
