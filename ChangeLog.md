@@ -7,6 +7,10 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
+- The API version was bumped from 1.0 to 2.0 due to lots of changes in this version.
+
+<br>
+
 - Python binding now supports **Cython** compiler, which significantly improves the performance. Some benchmarks  report that this is 30% faster than pure Python binding. The exact number depends on cases and running platforms, however.
 
     To install this Cython binding, Cython must be installed, recommended via `pip` or `easy_install` for newer version.
