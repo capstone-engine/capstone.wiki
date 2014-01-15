@@ -29,7 +29,7 @@ The benchmark tool can be found in `suite/benchmark.py`
   See [http://capstone-engine.org/documentation.html](http://capstone-engine.org/documentation.html), or sample code in main repo (test\*.c for C code, test\*.py for Python, Test\*.java for Java) for how to do that.
 
 <br>
-- New option **CS_OPT_MEM** let you specify your own functions for dynamically memory management used internally by Capstone. By default, we just use system's functions: malloc(), calloc(), realloc() & free().
+- New option **CS_OPT_MEM** let you specify your own functions for dynamically memory management used internally by Capstone. By default, we just use system's functions: *malloc()*, *calloc()*, *realloc()*, *free()* & *vsnprintf()* (vsnprintf() is involved because it might call malloc() internally)
 
 <br>
 - **PowerPC** architecture is supported. So Capstone can disassemble 5 archs now: Arm, Arm64, Mips, PPC & X86.
