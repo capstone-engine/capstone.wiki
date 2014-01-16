@@ -7,6 +7,10 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
+- Capstone now can compile/install on all *BSD Unix, including the latest FreeBSD 10.
+
+<br>
+
 - The API version was bumped from 1.0 to 2.0 due to lots of changes in this version.
 
 <br>
