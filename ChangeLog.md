@@ -7,7 +7,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 <br>
 
-- Capstone now can compile/install on all *BSD Unix, including the latest FreeBSD 10.
+- Capstone now can compile/install on all *nix, including *BSD, the latest FreeBSD 10 & Solaris 11.
 
 <br>
 
