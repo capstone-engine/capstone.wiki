@@ -1,7 +1,4 @@
-This page details all the changes in the **next** branch, against the **master** branch. This *next* branch will become _next version_, and will be merged into the *master* branch when next version is released.
-
-The latest *next* code can be directly retrieved from [https://github.com/aquynh/capstone/archive/next.zip](https://github.com/aquynh/capstone/archive/next.zip), or via git - see instructions at the bottom of this page.
-
+This page details all the changes in 2.0 version, which was release Jan 22nd, 2014
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
@@ -165,35 +162,3 @@ The benchmark tool can be found in `suite/benchmark.py`
 - ARM: support friendly alias register names
 
   Thanks to this, instead of output as `sub r12, r11, 0x14`, now we have `sub ip, fp, 0x14`
-
-----
-
-## Checkout -next branch
-
-
-To checkout **next** branch, simply do this:
-
-```bash
-    $ git pull
-    $ git checkout next
-```
-
-Then make sure to compile and install new code:
-
-```bash
-    $ make clean
-    $ make
-    $ sudo make install
-```
-
-The *next* branch is frequently updated, so make sure to always get the latest code with:
-
-```bash
-    $ git pull origin next
-```
-
-Any time you want to get back to **master** branch, do:
-
-```bash
-    $ git checkout master
-```
