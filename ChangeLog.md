@@ -7,7 +7,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 - **Python**: verify & enforce the rule: binding have the same API version with the core. Refuse to run otherwise.
-- Add new error code *CS_ERR_VERSION* to report when binding & core have different version.
+- Add new error code *CS_ERR_VERSION* to report when binding & core have different API version.
 - **X86**: update *regs_read/write* with ECX/RCX registers on REP instructions.
 - **X86**: now we can handle *AVX512* instructions.
 - **make.sh** now can be used to *uninstall* the core engine: `sudo ./make.sh uninstall`
