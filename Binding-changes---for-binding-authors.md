@@ -1,6 +1,6 @@
 This page details all the changes affecting the bindings, so binding authors only need to look into here to update theirs.
 
-- API version bumped to **2.1**, so all bindings should update their info.
+- **API version** bumped to **2.1**, so all bindings should update their info.
 
 - **PPC update** (see include/ppc.h):
 
