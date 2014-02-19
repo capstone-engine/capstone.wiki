@@ -6,7 +6,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
-- API version bumped from 2.0 to 2.1
+- API version bumped from 2.0 to **2.1**.
 - Mips core added a new instruction *MIPS_INS_DLSA* & a new group *MIPS_GRP_NOTNACL*
 - **Python**: verify & enforce the rule: binding have the same API version with the core. Refuse to run otherwise.
 - Add new error code *CS_ERR_VERSION* to report when binding & core have different API version.
