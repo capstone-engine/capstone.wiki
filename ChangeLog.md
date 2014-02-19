@@ -31,9 +31,8 @@ To checkout **next** branch, simply do this:
 Then make sure to compile and install new code:
 
 ```bash
-    $ make clean
-    $ make
-    $ sudo make install
+    $ ./make.sh
+    $ sudo ./make.sh install
 ```
 
 The *next* branch is frequently updated, so make sure to always get the latest code with:
