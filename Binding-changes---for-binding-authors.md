@@ -1,5 +1,7 @@
 This page details all the changes affecting the bindings, so binding authors only need to look into here to update theirs.
 
+- API version bumped to *2.1*, so all bindings should update their info.
+
 - **PPC update** (see include/ppc.h):
 
   https://github.com/aquynh/capstone/commit/8b915ed765d7d755c2902c3efee44622b203ef62
@@ -18,6 +20,6 @@ This page details all the changes affecting the bindings, so binding authors onl
 
   https://github.com/aquynh/capstone/commit/590d1cfd9acc0ac7155ae23b37d3fe154660e041
 
-- Added new error code CS_ERR_VERSION to report out-of-sync version between binding & core
+- Added new error code **CS_ERR_VERSION** to report out-of-sync version between binding & core
 
   https://github.com/aquynh/capstone/commit/4f220287d1944db17891dc992161604f16b565fe
