@@ -1,0 +1,19 @@
+This page details all the changes affecting the bindings, so binding authors only need to look into here to update theirs.
+
+- **PPC update** (see include/ppc.h):
+  https://github.com/aquynh/capstone/commit/8b915ed765d7d755c2902c3efee44622b203ef62
+
+- **Mips update** (see include/mips.h):
+  https://github.com/aquynh/capstone/commit/bc0b3b92fdea909479d36031eddca8f181baa752
+
+- **X86 update** (see include/x86.h):
+  https://github.com/aquynh/capstone/commit/13f40d26a2572bd6938a4e508a6133720cb6d967
+  https://github.com/aquynh/capstone/commit/9dfdae64216c002cc1b774cbca8ec28526b374e8
+
+- Make sure to verify binding version with core version (best to do this in **open** function, **before doing anything else**). See example in Python binding:
+  https://github.com/aquynh/capstone/commit/590d1cfd9acc0ac7155ae23b37d3fe154660e041
+
+- Added new error code CS_ERR_VERSION to report out-of-sync version between binding & core
+  https://github.com/aquynh/capstone/commit/4f220287d1944db17891dc992161604f16b565fe
+
+-   Binding implementation can 
