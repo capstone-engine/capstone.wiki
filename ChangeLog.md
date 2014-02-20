@@ -6,6 +6,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
+- Python binding now has **disasm_lite** method, which only returns tuples of **(address, size, mnemonic, op_str)** rather than a whole object CsInsn. This improves performance by 15%.
 - **API** version bumped from 2.0 to **2.1**.
 - **Mips** core added a new instruction *MIPS_INS_DLSA* & a new group *MIPS_GRP_NOTNACL*
 - **Python**: verify & enforce the rule: binding have the same API version with the core. Refuse to run otherwise.
