@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
+- Significantly **reduce framework size** without sacrificing on performance. X86-only binary size reduce nearly 3 times, from 2MB to 700KB.
+
 - Fixed some memory leaking in Java & Cython bindings.
 
 - **Python** binding now has **disasm_lite()** method, which only returns tuples of **(address, size, mnemonic, op_str)**, rather than list of CsInsn objects. This improves performance by around **30%** in some benchmarks.
