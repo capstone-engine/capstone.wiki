@@ -14,7 +14,9 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - **API** version bumped from 2.0 to **2.1**.
 
-- **Mips** core added a new instruction *MIPS_INS_DLSA* & a new group *MIPS_GRP_NOTNACL*
+- **PowerPC**: added new instructions *FMR* & *MSYNC*. Also added new groups *BOOKE* & *NOTBOOKE*.
+
+- **Mips**: added a new instruction *MIPS_INS_DLSA* & a new group *MIPS_GRP_NOTNACL*
 
 - **Python**: verify & enforce the rule: binding have the same API version with the core. Refuse to run otherwise.
 
