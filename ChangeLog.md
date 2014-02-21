@@ -16,6 +16,8 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - **API** version bumped from 2.0 to **2.1**.
 
+- Updated **ARM** & **ARM64** core to fix some minor issues.
+
 - **PowerPC**: added new instructions *FMR* & *MSYNC*. Also added new groups *BOOKE* & *NOTBOOKE*.
 
 - **Mips**: added a new instruction *MIPS_INS_DLSA* & a new group *MIPS_GRP_NOTNACL*
