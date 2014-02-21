@@ -10,7 +10,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
 - **Python** binding now has **disasm_lite()** method, which only returns tuples of **(address, size, mnemonic, op_str)**, rather than list of CsInsn objects. This improves performance by around **30%** in some benchmarks.
 
-  See bindings/python/test_lite.py to understand how this new API work.
+  See sample code *bindings/python/test_lite.py* to understand how this new API works.
 
 - **API** version bumped from 2.0 to **2.1**.
 
