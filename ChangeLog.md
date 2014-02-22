@@ -6,6 +6,10 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
+- Add a new **diet** compile option, which eliminate some 'redundant' data fields in *cs_insn* struct, such as @mnemonic, @op_str, @regs_read, @regs_write & @groups. This reduces the binary size by around 40%, make Capstone more suitable for embedding or use in kernel environment.
+
+  At the same time, the API **cs_support** is extended to check if the library is compiled with *diet* option. A query value **CS_SUPPORT_DIET** was added for this purpose.
+
 - Significantly trim down **the framework size**, without sacrificing on performance. X86-only binary size reduces nearly 3 times, from *2 MB* to **700 KB** now. This also reduces the memory consumed by the same amount.
 
   The whole library, including all 5 archs, is **1.9 MB** now (it was **3.2 MB** in 2.0)
