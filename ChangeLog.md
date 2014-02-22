@@ -10,7 +10,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
   To compile Capstone in *diet* mode, modify **config.mk** accordingly before compiling.
 
-  At the same time, the API **cs_support** is extended to check if the library is compiled with *diet* option. A query value **CS_SUPPORT_DIET** was added for this purpose.
+  At the same time, the API **cs_support** is extended (but keep backward compatibility) to check if the library was compiled with *diet* option. A query value **CS_SUPPORT_DIET** was added for this purpose.
 
 - Significantly trim down **the framework size**, without sacrificing on performance. X86-only binary size reduces nearly 3 times, from *2 MB* to **700 KB** now. This also reduces the memory consumed by the same amount.
 
