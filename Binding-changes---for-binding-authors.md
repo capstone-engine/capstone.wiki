@@ -2,9 +2,9 @@ This page details all the changes affecting the bindings, so binding authors onl
 
 - **Diet** mode added **CS_SUPPORT_DIET** & **CS_ERR_DIET** error code.
 
-  CS_ERR_DIET = 10 # Information irrelevant in diet engine
+  CS_ERR_DIET = 10
 
-  CS_SUPPORT_DIET = 0xFFFF+1 # query id for cs_support()
+  CS_SUPPORT_DIET = (0xFFFF+1)   // CS_SUPPORT_DIET is of **int** type.
 
 - **API version** bumped to **2.1**, so all bindings should update their info.
 
