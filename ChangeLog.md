@@ -10,7 +10,7 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
   To compile Capstone in *diet* mode, modify **config.mk** accordingly before compiling.
 
-  At the same time, the API **cs_support** is extended (but keep backward compatibility) to check if the library was compiled with *diet* option. A query value **CS_SUPPORT_DIET** was added for this purpose.
+  At the same time, the API **cs_support()** is extended (but still have backward compatibility) to check if the library was compiled with *diet* option. A query value **CS_SUPPORT_DIET** was added for this purpose.
 
   This change also added new error code **CS_ERR_DIET**, which report the issue when irrelevant data/APIs are used in *diet* mode.
 
