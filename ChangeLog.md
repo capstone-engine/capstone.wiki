@@ -12,6 +12,8 @@ NOTE: changes are listed in order: newer changes are at the top, older changes a
 
   At the same time, the API **cs_support** is extended (but keep backward compatibility) to check if the library was compiled with *diet* option. A query value **CS_SUPPORT_DIET** was added for this purpose.
 
+  This change also added new error code CS_ERR_DIET, which report the issue when irrelevant data/APIs are used in *diet* mode.
+
 - Significantly trim down **the framework size**, without sacrificing on performance. X86-only binary size reduces nearly 3 times, from *2 MB* to **700 KB** now. This also reduces the memory consumed by the same amount.
 
   The whole library, including all 5 archs, is **1.9 MB** now (it was **3.2 MB** in 2.0)
