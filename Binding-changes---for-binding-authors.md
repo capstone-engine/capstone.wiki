@@ -28,4 +28,6 @@ This page details all the changes affecting the bindings, so binding authors onl
 
 - Added new error code **CS_ERR_VERSION** to report out-of-sync version between binding & core
 
-  https://github.com/aquynh/capstone/commit/4f220287d1944db17891dc992161604f16b565fe
+  CS_ERR_VERSION = 9
+
+  See https://github.com/aquynh/capstone/commit/4f220287d1944db17891dc992161604f16b565fe
