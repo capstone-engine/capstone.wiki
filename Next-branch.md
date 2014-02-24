@@ -28,6 +28,4 @@ Any time you want to get back to **master** branch, do:
     $ git checkout master
 ```
 
-see instructions at the bottom of this page.
-
 
