@@ -6,6 +6,13 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
+- Python binding has new API: **cs_version_bind()**, which returns binding's version, which might differ from core's API version. Thanks to this, we can verify if the core & binding are compatible with 1 line of Python code like below:
+
+```
+  $ python -c "from capstone import *; print(cs_version_bind() == cs_version())”
+  True
+```
+
 - Add a new **diet** compile option, which eliminate some 'redundant' data fields in *cs_insn* struct, such as @mnemonic, @op_str, @regs_read, @regs_write & @groups. This reduces the binary size by up to *50%* in some individual arch, make Capstone more suitable for embedding or use in kernel environment.
 
   To compile Capstone in *diet* mode, modify **config.mk** accordingly before compiling.
