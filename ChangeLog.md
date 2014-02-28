@@ -20,6 +20,8 @@ cs_err cs_close(csh *handle);
   
   Internally, this API invalidates *handle* after *cs_close()*. This is to make sure it is impossible to (wrongly) continue to use other APIs after that.
 
+  NOTE: this should only affect C program using the core API, but should not have any impact on binding users (which should hide this change from users)
+
 - Python binding has new API: **cs_version_bind()**, which returns binding's version, which might differ from core's API version. Thanks to this, we can verify if the core & binding are compatible with 1 line of Python code like below:
 
 ```
