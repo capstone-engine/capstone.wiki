@@ -6,6 +6,19 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
+- API change: **cs_close()** changes from
+
+```
+cs_err cs_close(csh handle);
+```
+
+to
+
+```
+cs_err cs_close(csh *handle);
+```
+  Internally, this API invalidates *handle* after *cs_close()*. This is to make sure it is impossible to (wrongly) continue to use other APIs after that.
+
 - Python binding has new API: **cs_version_bind()**, which returns binding's version, which might differ from core's API version. Thanks to this, we can verify if the core & binding are compatible with 1 line of Python code like below:
 
 ```
