@@ -1,5 +1,19 @@
 This page details all the changes affecting the bindings, so binding authors only need to look into here to update theirs.
 
+- API change: **cs_close()** changes from
+
+```
+cs_err cs_close(csh handle);
+```
+
+to
+
+```
+cs_err cs_close(csh *handle);
+```
+  
+  Internally, this API invalidates *handle* after *cs_close()*. This is to make sure it is impossible to (wrongly) continue to use other APIs after that.
+
 - **Diet** mode added **CS_SUPPORT_DIET** & **CS_ERR_DIET** error code.
 
   CS_ERR_DIET = 10
