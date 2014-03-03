@@ -55,7 +55,7 @@ cs_err cs_close(csh *handle);
 
 - **PowerPC**: added new instructions *FMR* & *MSYNC*. Also added new groups *BOOKE* & *NOTBOOKE*.
 
-- **Mips**: added a new instruction *MIPS_INS_DLSA* & a new group *MIPS_GRP_NOTNACL*
+- **Mips**: added a new instruction *DLSA* & a new group *MIPS_GRP_NOTNACL*
 
 - **Python**: verify & enforce the rule: binding have the same API version with the core. Refuse to run otherwise.
 
