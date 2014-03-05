@@ -1,6 +1,6 @@
-(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-2.0) for the detailed changelog of v2.0)
+(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-2.1) for the detailed changelog of v2.1)
 
-This page details all the changes in the **next** branch, against the **master** branch. This *next* branch will become _next version_ (**2.1**), and will be merged into the *master* branch when next version is released.
+This page details all the changes in the **next** branch, against the **master** branch. This *next* branch will become _next version_, and will be merged into the *master* branch when next version is released.
 
 The latest *next* code can be directly retrieved from [https://github.com/aquynh/capstone/archive/next.zip](https://github.com/aquynh/capstone/archive/next.zip), or via git - see instructions at the bottom of this page.
 
