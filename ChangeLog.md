@@ -7,6 +7,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 NOTE: changes are listed in order: newer changes are at the top, older changes are at the bottom.
 
 - Reduced stack variable size of *insn_cache* in *cs_disasm_ex()* in case the of *diet* engine. This might fix a crash bug in OSX due to *too big kernel stack memory allocated*.
+
 ---
 
 ## Checkout -next branch
