@@ -8,7 +8,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - Fixed a **buffer-overflow/info-leaking** bug in **Thumb** mode of *ARM* arch. This bug was there since version *1.0*.
 
-- Reduced stack variable size of *insn_cache* in *cs_disasm_ex()* if *USE_SYS_DYN_MEM* is redefined. This fixes a crash bug in OSX kernel when embedding Capstone: this is due to *too big kernel stack memory allocated*.
+- Reduced stack variable size of *insn_cache* in *cs_disasm_ex()* if *USE_SYS_DYN_MEM* is redefined. This **fixes a crash bug in OSX kernel** when embedding Capstone: this is due to *too big kernel stack memory allocated*.
 
 ---
 
