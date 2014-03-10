@@ -6,7 +6,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
-- *ARM*: support assembly syntax **CS_OPT_SYNTAX_NOREGNAME** that prints out registers with numbers (ex: rather than register name `fp` (default), printing out `r11` instead)
+- **ARM**: support assembly syntax **CS_OPT_SYNTAX_NOREGNAME** printing out registers with numbers (ex: rather than register name `fp` (default), printing out `r11` instead)
 
 - **API version** bumped to **2.2** due to the addition of Sparc.
 
