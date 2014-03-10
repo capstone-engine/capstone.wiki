@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **API version** bumped to **2.2** due to the addition of Sparc.
+
 - **Sparc**: add Sparc architecture support, including *SparcV9*. So now Capstone supports 6 archs: Arm, Arm64, Mips, PPC, Sparc & X86.
 
 - Fixed a **buffer-overflow/info-leaking** bug in **Thumb** mode of *ARM* arch. This bug was there since version *1.0*.
