@@ -6,6 +6,12 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **SystemZ** architecture support was added. 
+
+  For sample C code, see tests/test\*.c.
+
+  For sample Python code, see bindings/python/test\*.py
+
 - Fix a bug in X86 when Capstone cannot handle short instruction (with SIB byte present)
 
 - Print -9 rather than -0x9 (arm, mips, x86)
