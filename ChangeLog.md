@@ -8,9 +8,11 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - **SystemZ** architecture support was added. 
 
-  For sample C code, see tests/test\*.c.
+  For *sample C code*, see tests/test\*.c.
 
-  For sample Python code, see bindings/python/test\*.py
+  For *sample Python code*, see bindings/python/test\*.py
+
+  For *sample Java code*, see bindings/java/test\*.py
 
 - Fix a bug in X86 when Capstone cannot handle short instruction (with SIB byte present)
 
