@@ -6,6 +6,10 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- Fix a bug in X86 when Capstone cannot handle short instruction (with SIB byte present)
+
+- Print -9 rather than -0x9 (arm, mips, x86)
+
 - Fix SONAME setup for dynamic libraries on Linux
 
 - **ARM**: support assembly syntax **CS_OPT_SYNTAX_NOREGNAME** printing out registers with numbers (ex: rather than register name `fp` (default), printing out `r11` instead)
