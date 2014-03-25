@@ -16,9 +16,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
   For *sample Java code*, see bindings/java/test\*.py
 
-- Fix a bug in X86 when Capstone cannot handle short instruction (with SIB byte present)
+- Fix a bug in *X86* when Capstone cannot handle short instruction (with SIB byte present)
 
-- Print -9 rather than -0x9 (arm, mips, x86)
+- Print -9 rather than -0x9 (arm64, mips, x86)
 
 - Fix SONAME setup for dynamic libraries on Linux
 
