@@ -6,7 +6,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
-- Set dylib versioning for OSX (also added *libcapstone.2.dylib* for this)
+- Set **library versioning** for *dylib* of OSX (also added *libcapstone.2.dylib* for this)
 
 - **SystemZ** architecture support was added. 
 
