@@ -6,6 +6,10 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- New compile time option **CAPSTONE_X86_COMPACT**: [http://capstone-engine.org/x86compact.html](http://capstone-engine.org/x86compact.html)
+
+  Also add new cs_support option **CS_SUPPORT_X86_COMPACT**
+
 - Set **library versioning** for *dylib* of OSX (also added *libcapstone.2.dylib* for this)
 
 - **SystemZ** architecture support was added. 
