@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **X86**: do not print memory offset in *negative* form. Also do not use *negative form* for immediate constants.
+
 - New compile time option **CAPSTONE_X86_REDUCE**: [http://capstone-engine.org/x86reduce.html](http://capstone-engine.org/x86reduce.html)
 
   Also added new *cs_support option* named **CS_SUPPORT_X86_REDUCE** to check for this *reduce* status.
