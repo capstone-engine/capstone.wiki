@@ -14,13 +14,13 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
     $ ./make.sh armv7
     ```
 
-    - To compile for **ArmV7s** (*e.g. iPad 4, iPhone 5(c), iPad mini*), run:
+    - To compile for **ArmV7s** (*iPad 4, iPhone 5(c), iPad mini*), run:
 
     ```
     $ ./make.sh armv7s
     ```
 
-    - To compile for **Arm64** (*e.g. iPhone 5S, iPad mini Retina, iPad Air*), run:
+    - To compile for **Arm64** (*iPhone 5S, iPad mini Retina, iPad Air*), run:
 
     ```
     $ ./make.sh arm64
