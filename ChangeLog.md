@@ -8,19 +8,19 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - Support cross-compile for **iOS devices** from *OSX machine*.
 
-  - To compile for **ArmV7** (*iPod 4, iPad 1/2/3, iPhone4, iPhone4S*), run:
+    - To compile for **ArmV7** (*iPod 4, iPad 1/2/3, iPhone4, iPhone4S*), run:
 
 ```
     $ ./make.sh armv7
 ```
 
-  - To compile for **ArmV7s** (*e.g. iPad 4, iPhone 5(c), iPad mini*), run:
+    - To compile for **ArmV7s** (*e.g. iPad 4, iPhone 5(c), iPad mini*), run:
 
 ```
     $ ./make.sh armv7s
 ```
 
-  - To compile for **Arm64** (*e.g. iPhone 5S, iPad mini Retina, iPad Air*), run:
+    - To compile for **Arm64** (*e.g. iPhone 5S, iPad mini Retina, iPad Air*), run:
 
 ```
     $ ./make.sh arm64
