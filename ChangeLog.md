@@ -14,7 +14,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
     $ ./make.sh armv7
     ```
 
-    - To compile for **ArmV7s** (*iPad 4, iPhone 5(c), iPad mini*), run:
+    - To compile for **ArmV7s** (*iPad 4, iPhone 5C, iPad mini*), run:
 
     ```
     $ ./make.sh armv7s
