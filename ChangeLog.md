@@ -22,9 +22,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
     - To compile for **Arm64** (*e.g. iPhone 5S, iPad mini Retina, iPad Air*), run:
 
-```
+    ```
     $ ./make.sh arm64
-```
+    ```
 
 
 - **X86**: do not print memory offset in *negative* form. Also do not use *negative form* for immediate constants.
