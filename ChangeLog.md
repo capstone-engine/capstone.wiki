@@ -10,8 +10,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
   To compile for ArmV7 (iPod 4, iPad 1/2/3, iPhone4, iPhone4S), run:
 
+```
     $ ./make.sh armv7
-
+```
 
 - **X86**: do not print memory offset in *negative* form. Also do not use *negative form* for immediate constants.
 
