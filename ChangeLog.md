@@ -26,7 +26,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
     $ ./make.sh ios_arm64
     ```
 
-    - To compile for **all iDevices** (*armv7, armv7s, arm64*), run:
+    - To compile for **all iDevices** (*armv7 + armv7s + arm64*), run:
 
     ```
     $ ./make.sh ios
