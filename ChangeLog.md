@@ -11,19 +11,25 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
     - To compile for **ArmV7** (*iPod 4, iPad 1/2/3, iPhone4, iPhone4S*), run:
 
     ```
-    $ ./make.sh armv7
+    $ ./make.sh ios_armv7
     ```
 
     - To compile for **ArmV7s** (*iPad 4, iPhone 5C, iPad mini*), run:
 
     ```
-    $ ./make.sh armv7s
+    $ ./make.sh ios_armv7s
     ```
 
     - To compile for **Arm64** (*iPhone 5S, iPad mini Retina, iPad Air*), run:
 
     ```
-    $ ./make.sh arm64
+    $ ./make.sh ios_arm64
+    ```
+
+    - To compile for **all iDevices** (*armv7, armv7s, arm64*), run:
+
+    ```
+    $ ./make.sh ios
     ```
 
 
