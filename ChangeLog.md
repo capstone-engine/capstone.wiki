@@ -28,7 +28,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - **API version** bumped to **2.2** due to the addition of Sparc.
 
-- **Sparc**: add Sparc architecture support, including *SparcV9*. So now Capstone supports 6 archs: Arm, Arm64, Mips, PPC, Sparc & X86.
+- **Sparc**: add Sparc architecture support, including *SparcV9*.
 
 ---
 
