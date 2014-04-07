@@ -6,6 +6,12 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- Support cross-compile for **Android devices** - this requires [Android NDK](http://developer.android.com/tools/sdk/ndk/index.html) installed.
+
+    ```
+    $ ./make.sh cross-android
+    ```
+
 - Support cross-compile for **iOS devices** from *OSX machine*.
 
     - To compile for **ArmV7** (*iPod 4, iPad 1/2/3, iPhone4, iPhone4S*), run:
