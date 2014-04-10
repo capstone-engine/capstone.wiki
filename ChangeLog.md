@@ -6,6 +6,12 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- Add SKIPDATA mode. See http://capstone-engine.org/skipdata.html for more details.
+
+  For sample C code, see [https://github.com/aquynh/capstone/blob/next/tests/test_skipdata.c](https://github.com/aquynh/capstone/blob/next/tests/test_skipdata.c)
+
+  For sample Python code, see [https://github.com/aquynh/capstone/blob/next/bindings/python/test_skipdata.py](https://github.com/aquynh/capstone/blob/next/bindings/python/test_skipdata.py)
+
 - Support cross-compile for **Android devices** - this requires [Android NDK](http://developer.android.com/tools/sdk/ndk/index.html) installed.
 
     ```
