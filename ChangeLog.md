@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **Arm**: print negative address Imm without prefix 0x if Imm >= -9
+
 - Add SKIPDATA mode. See http://capstone-engine.org/skipdata.html for more details.
 
   For sample C code, see [https://github.com/aquynh/capstone/blob/next/tests/test_skipdata.c](https://github.com/aquynh/capstone/blob/next/tests/test_skipdata.c)
