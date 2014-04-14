@@ -11,7 +11,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
         $ cd bindings/python
         $ sudo make install3
 
-  Of course, Python2 module can still be installed with:
+  Of course, **Python2** module can still be installed with:
 
         $ cd bindings/python
         $ sudo make install
