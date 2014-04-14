@@ -6,6 +6,18 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **Python3** support is available. To install Python3 module, do:
+
+    $ cd bindings/python
+    $ sudo make install3
+
+  Of course, Python2 module can still be installed with:
+
+    $ cd bindings/python
+    $ sudo make install
+
+  See [https://github.com/aquynh/capstone/blob/next/bindings/python/README](https://github.com/aquynh/capstone/blob/next/bindings/python/README) for further instructions
+
 - **Arm**: print negative address Imm without prefix 0x if Imm >= -9
 
 - Add SKIPDATA mode. See http://capstone-engine.org/skipdata.html for more details.
