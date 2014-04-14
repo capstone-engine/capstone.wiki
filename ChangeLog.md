@@ -13,8 +13,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
   Of course, **Python2** module can still be installed with:
 
-        $ cd bindings/python
-        $ sudo make install
+      $ cd bindings/python
+      $ sudo make install
 
   See [https://github.com/aquynh/capstone/blob/next/bindings/python/README](https://github.com/aquynh/capstone/blob/next/bindings/python/README) for further instructions
 
