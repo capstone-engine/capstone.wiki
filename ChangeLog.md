@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **X86**: handle SAL instructions properly.
+
 - **Python3** support is available. To install Python3 module, do:
 
         $ cd bindings/python
