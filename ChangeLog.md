@@ -6,11 +6,11 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
-- **X86**: properly handle TEST instructions with opcode 0xF6, 0xF7 (MRM1m)
+- **X86**: properly handle **TEST** instructions with opcode **0xF6**, **0xF7** (MRM1m)
 
-- **X86**: properly handle arithmetic instructions with 0x82 opcode.
+- **X86**: properly handle arithmetic instructions with **0x82** opcode.
 
-- **X86** : handle Hint NOP instructions: see [http://code.google.com/p/corkami/wiki/x86oddities?show=content](http://code.google.com/p/corkami/wiki/x86oddities?show=content)
+- **X86** : handle **Hint NOP** instructions: see [http://code.google.com/p/corkami/wiki/x86oddities?show=content](http://code.google.com/p/corkami/wiki/x86oddities?show=content)
 
 - **X86**: handle SAL instructions properly.
 
