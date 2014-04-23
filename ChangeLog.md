@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **X86**: handle FSTP & FSTPNCE instructions introduced in [http://blogs.technet.com/b/mmpc/archive/2013/06/24/investigation-of-a-new-undocumented-instruction-trick.aspx](http://blogs.technet.com/b/mmpc/archive/2013/06/24/investigation-of-a-new-undocumented-instruction-trick.aspx)
+
 - **X86**: properly handle **TEST** instructions with opcode **0xF6**, **0xF7** (MRM1m)
 
 - **X86**: properly handle arithmetic instructions with **0x82** opcode.
