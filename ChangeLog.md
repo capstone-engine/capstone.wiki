@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **X86**: handle instructions with LOCK/REP/REPNE prefix after other prefixes. 
+
 - **X86**: fixes some tricky instructions: BOUND, MOVcr/rc/dr/rd. 
 
 - **X86**: handle FSTP & FSTPNCE instructions introduced in [http://blogs.technet.com/b/mmpc/archive/2013/06/24/investigation-of-a-new-undocumented-instruction-trick.aspx](http://blogs.technet.com/b/mmpc/archive/2013/06/24/investigation-of-a-new-undocumented-instruction-trick.aspx)
