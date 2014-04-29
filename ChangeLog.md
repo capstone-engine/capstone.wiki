@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- Rename *config.mk*'s option **USE_SYS_DYN_MEM** to **CAPSTONE_USE_SYS_DYN_MEM**.
+
 - It is now possible to customize Capstone **without having to edit config.mk**. This can be done by passing the desired options on commandline to make.sh, as followings.
 
         $ CAPSTONE_ARCH="arm aarch64 x86" CAPSTONE_USE_SYS_DYN_MEM=no CAPSTONE_DIET=yes CAPSTONE_X86_REDUCE=yes ./make.sh
