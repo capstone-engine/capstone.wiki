@@ -8,7 +8,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - It is now possible to customize Capstone without having to edit config.mk. This can be done by passing the desired options on commandline to make.sh, as followings.
 
-    $ CAPSTONE_ARCH="arm aarch64 x86" CAPSTONE_DIET=yes CAPSTONE_X86_REDUCE=yes ./make.sh
+      $ CAPSTONE_ARCH="arm aarch64 x86" CAPSTONE_DIET=yes CAPSTONE_X86_REDUCE=yes ./make.sh
 
 - **X86**: handle another NOP instruction with opcode *0f18* (Example: *0f1838* = *NOP dword ptr [eax]*)
 
