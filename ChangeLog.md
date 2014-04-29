@@ -6,6 +6,10 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- Support out-of-tree build, so the generated binaries will be gathered into a place. Do this by passing the built directory to ./make.sh, as followings.
+
+        $ BUILDDIR=build ./make.sh
+
 - Rename *config.mk*'s option **USE_SYS_DYN_MEM** to **CAPSTONE_USE_SYS_DYN_MEM**.
 
 - It is now possible to customize Capstone **without having to edit config.mk**. This can be done by passing the desired options on commandline to make.sh, as followings.
