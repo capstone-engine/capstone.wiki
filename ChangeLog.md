@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **Arm**: properly handle relative branch instructions: now target addresses are fixed to reflect the real addresses, not just encoding addresses.
+
 - **X86**: properly support **3DNow** instructions.
 
 - Support out-of-tree build, so the generated binaries will be gathered into a place. Do this by passing the built directory to `make.sh`, as followings.
