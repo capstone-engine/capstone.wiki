@@ -6,7 +6,9 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
-- **Visual Studio**: now Capstone can be compiled on Windows using VisualStudio.
+- **Visual Studio**: now Capstone can be compiled on Windows using **VisualStudio** (using version 2010 & up).
+
+- **Python**: handle invalid arguments (zero value) for *reg_name()* & *insn_name()* for class *CsInsn*.
 
 - Fixed the crash issue on Gentoo Linux.
 
