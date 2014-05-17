@@ -8,7 +8,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - **Visual Studio**: now Capstone can be compiled on Windows using **VisualStudio** (using version 2010 & up).
 
-- **Python**: handle invalid arguments (zero value) for *reg_name()* & *insn_name()* for class *CsInsn*.
+- **Python**: handle invalid arguments (zero value) for methods *reg_name()* & *insn_name()* of class *CsInsn*.
 
 - Fixed the crash issue on Gentoo Linux.
 
