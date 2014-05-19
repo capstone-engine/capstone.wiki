@@ -8,6 +8,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - **Visual Studio**: now Capstone can be natively compiled on Windows using *Microsoft Visual Studio 2010 & up*: [https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT)
 
+- **Arm64**: do not consider *WZR* & *XZR* alias registers. For this reason, we now have 2 more registers *ARM64_REG_WZR* & *ARM64_REG_XZR* (see [https://github.com/aquynh/capstone/blob/next/include/arm64.h](https://github.com/aquynh/capstone/blob/next/include/arm64.h))
+
 - **Python**: handle invalid arguments (zero value) for methods *reg_name()* & *insn_name()* of class *CsInsn*.
 
 - Fixed the crash issue on Gentoo Linux.
