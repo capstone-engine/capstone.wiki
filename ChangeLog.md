@@ -6,7 +6,7 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
-- **Visual Studio**: now Capstone can be compiled on Windows using **VisualStudio** (using version 2010 & up): [https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT)
+- **Visual Studio**: now Capstone can be natively compiled on Windows using *Microsoft Visual Studio 2010 & up*: [https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT)
 
 - **Python**: handle invalid arguments (zero value) for methods *reg_name()* & *insn_name()* of class *CsInsn*.
 
