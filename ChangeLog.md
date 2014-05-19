@@ -16,7 +16,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 - **Arm**: properly handle relative branch instructions: now target addresses are fixed to reflect the real addresses, not just encoding addresses.
 
-- **X86**: properly support **3DNow** instructions.
+- **X86**: support **3DNow** instructions (at the moment, LLVM cannot do this).
 
 - Support out-of-tree build, so the generated binaries will be gathered into a place. Do this by passing the built directory to `make.sh`, as followings.
 
