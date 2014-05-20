@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **MIPS**: fixed *cs_reg_name()* with *MIPS_REG_HI*, *MIPS_REG_LO*, and *MIPS_REG_PC* registers.
+
 - **Visual Studio**: now Capstone can be natively compiled on Windows using *Microsoft Visual Studio 2010 & up*: [https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT)
 
 - **Arm64**: do not consider *WZR* & *XZR* alias registers. For this reason, we now have 2 more registers *ARM64_REG_WZR* & *ARM64_REG_XZR* (see [https://github.com/aquynh/capstone/blob/next/include/arm64.h](https://github.com/aquynh/capstone/blob/next/include/arm64.h))
