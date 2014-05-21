@@ -5,6 +5,7 @@ This page details all the changes in the [**next**](https://github.com/aquynh/ca
 The latest *next* code can be directly retrieved from [https://github.com/aquynh/capstone/archive/next.zip](https://github.com/aquynh/capstone/archive/next.zip), or via git - **see instructions at the bottom of this page**.
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
+---
 
 - **NodeJS binding**: Capstone now has *NodeJS binding*: [https://github.com/parasyte/node-capstone](https://github.com/parasyte/node-capstone). This is created & maintained independently by Jason Oster.
 
@@ -84,9 +85,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
   For *sample C code*, see tests/test\*.c.
 
-  For *sample Python code*, see bindings/python/test\*.py
+  For *sample Python code*, see test\*.py under [https://github.com/aquynh/capstone/tree/next/bindings/python](https://github.com/aquynh/capstone/tree/next/bindings/python)
 
-  For *sample Java code*, see bindings/java/test\*.py
+  For *sample Java code*, see test\*.java under [https://github.com/aquynh/capstone/tree/next/bindings/java](https://github.com/aquynh/capstone/tree/next/bindings/java)
 
 - **ARM**: support assembly syntax **CS_OPT_SYNTAX_NOREGNAME** printing out registers with numbers (ex: rather than register name `fp` (default), printing out `r11` instead)
 
