@@ -6,6 +6,8 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
+- **NodeJS binding**: Capstone now has *NodeJS binding*: [https://github.com/parasyte/node-capstone](https://github.com/parasyte/node-capstone). This is created & maintained by Jason Oster.
+
 - **X86**: *REP/REPNE* prefixes are only relevant with *MOVS/CMPS/SCAS/LODS/INS/OUTS* instructions.
 
 - **MIPS**: handle register names for *MIPS_REG_HI*, *MIPS_REG_LO*, and *MIPS_REG_PC* registers in  *cs_reg_name()*.
