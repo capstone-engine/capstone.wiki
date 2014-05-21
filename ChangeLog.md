@@ -5,6 +5,7 @@ This page details all the changes in the [**next**](https://github.com/aquynh/ca
 The latest *next* code can be directly retrieved from [https://github.com/aquynh/capstone/archive/next.zip](https://github.com/aquynh/capstone/archive/next.zip), or via git - **see instructions at the bottom of this page**.
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
+
 ---
 
 - **NodeJS binding**: Capstone now has *NodeJS binding*: [https://github.com/parasyte/node-capstone](https://github.com/parasyte/node-capstone). This is created & maintained independently by Jason Oster.
