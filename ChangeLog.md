@@ -6,7 +6,9 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
-- **MIPS**: fixed *cs_reg_name()* with *MIPS_REG_HI*, *MIPS_REG_LO*, and *MIPS_REG_PC* registers.
+- **X86**: *REP/REPNE* prefixes are only relevant with *MOVS/CMPS/SCAS/LODS/INS/OUTS* instructions.
+
+- **MIPS**: handle register names for *MIPS_REG_HI*, *MIPS_REG_LO*, and *MIPS_REG_PC* registers in  *cs_reg_name()*.
 
 - **Visual Studio**: now Capstone can be natively compiled on Windows using *Microsoft Visual Studio 2010 & up*: [https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_MSVC.TXT)
 
