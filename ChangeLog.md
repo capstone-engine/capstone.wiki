@@ -8,7 +8,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
-- **XCore**: support *XCore* architecture. See *tests/test_xcore.c* for C sample, *bindings/python/test_xcore.py* for Python sample or *bindings/java/TestXcore.java* for Java sample
+- **XCore**: support *XCore* architecture. See [tests/test_xcore.c](https://github.com/aquynh/capstone/blob/next/tests/test_xcore.c) for C sample, [bindings/python/test_xcore.py](https://github.com/aquynh/capstone/blob/next/bindings/python/test_xcore.py) for Python sample or [bindings/java/TestXcore.java](https://github.com/aquynh/capstone/blob/next/bindings/java/TestXcore.java) for Java sample.
 
 
 - **NodeJS binding**: Capstone now has *NodeJS binding*: [https://github.com/parasyte/node-capstone](https://github.com/parasyte/node-capstone). This is created & maintained independently by Jason Oster.
