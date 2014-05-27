@@ -8,6 +8,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **XCore**: support *XCore* architecture. See *tests/test_xcore.c* for C sample, *bindings/python/test_xcore.py* for Python sample or *bindings/java/TestXcore.java* for Java sample
+
+
 - **NodeJS binding**: Capstone now has *NodeJS binding*: [https://github.com/parasyte/node-capstone](https://github.com/parasyte/node-capstone). This is created & maintained independently by Jason Oster.
 
 - **X86**: *REP/REPNE* prefixes are only relevant with *MOVS/CMPS/SCAS/LODS/INS/OUTS* instructions.
