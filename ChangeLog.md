@@ -8,6 +8,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **Python**: fix an use-after-free bug.
+
 - **CMake**: support CMake, so now Capstone supports all the compilers supported by CMake. See [https://github.com/aquynh/capstone/blob/next/COMPILE_CMAKE.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_CMAKE.TXT) 
 
 - **XCore**: support *XCore* architecture. See [tests/test_xcore.c](https://github.com/aquynh/capstone/blob/next/tests/test_xcore.c) for C sample, [bindings/python/test_xcore.py](https://github.com/aquynh/capstone/blob/next/bindings/python/test_xcore.py) for Python sample or [bindings/java/TestXcore.java](https://github.com/aquynh/capstone/blob/next/bindings/java/TestXcore.java) for Java sample.
