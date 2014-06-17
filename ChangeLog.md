@@ -8,6 +8,10 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **X86**: Add new x86 instruction groups VM, INT, IRET, CALL & RET.
+
+- Fixed compilation on **Sparc** & **Mips** when using GCC toolchain.
+
 - **Faster core**: the core of all archs have been optimized and run faster with almost-zero heap memory consumed. Especially, *X86* engine is 3 ~ 4 times faster now.
 
 - **ARM**: add 4 new instructions ASRS, LSRS, VCLE, VCLT.
