@@ -8,6 +8,10 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **Faster core**: the core of all archs have been optimized and run faster with almost-zero heap memory consumed. Especially, *X86* engine is 3 ~ 4 times faster now.
+
+- **ARM**: add 4 new instructions ASRS, LSRS, VCLE, VCLT.
+
 - **Python**: fix an use-after-free bug.
 
 - **CMake**: support CMake, so now Capstone supports all the compilers supported by CMake. See [https://github.com/aquynh/capstone/blob/next/COMPILE_CMAKE.TXT](https://github.com/aquynh/capstone/blob/next/COMPILE_CMAKE.TXT) 
