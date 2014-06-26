@@ -8,6 +8,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **Ocaml** binding is now working: [https://github.com/aquynh/capstone/blob/next/bindings/ocaml/README]
+(https://github.com/aquynh/capstone/blob/next/bindings/ocaml/README)
+
 - **X86**: Add new x86 instruction groups VM, INT, IRET, CALL & RET.
 
 - Fixed compilation on **Sparc** & **Mips** when using GCC toolchain.
