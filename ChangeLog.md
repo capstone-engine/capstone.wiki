@@ -8,6 +8,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **X86**: properly handle RIP relative addressing instructions in 64bit mode.
+
 - **Ocaml** binding is now working: [https://github.com/aquynh/capstone/blob/next/bindings/ocaml/README]
 (https://github.com/aquynh/capstone/blob/next/bindings/ocaml/README)
 
