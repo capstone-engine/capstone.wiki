@@ -8,6 +8,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- **OSX build/install**: now we build & install universal binaries for x86 and x86_64 Mac. Install into `/usr/local` rather than `/usr`, thus integrates better with XCode.
+
 - **X86**: properly handle RIP relative addressing instructions in 64bit mode.
 
 - **Ocaml** binding is now working: [https://github.com/aquynh/capstone/blob/next/bindings/ocaml/README]
