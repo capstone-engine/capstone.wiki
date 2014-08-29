@@ -8,7 +8,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
-- **API**: recover the old simple API `cs_disasm()`, which does exactly what `cs_disasm_ex()` is doing. Marked `cs_disasm_ex()` deprecated - to be removed in some future version.
+- **API**: rename the API `cs_disasm_ex()` to `cs_disasm()`. Still support `cs_disasm_ex()`, but marked it as deprecated - to be removed in some future version.
 
 - **OSX build/install**: now `make.sh` builds & installs universal binaries for x86 and x86_64 Mac. Install go into `/usr/local` rather than `/usr`, thus integrate better with XCode.
 
