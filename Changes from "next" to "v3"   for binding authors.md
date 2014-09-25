@@ -1,6 +1,6 @@
 Changes from "next" to "v3" branch of Capstone:
 
-- Renamed API: now we use `**cs_disasm()**` rather than the obsolete `cs_disasm_ex()` (note: we still keep this obsolete API for now, but will remove it in the future).
+- Renamed API: now we use `cs_disasm()` rather than the obsolete `cs_disasm_ex()` (note: we still keep this obsolete API for now, but will remove it in the future).
 
 - New API: `cs_group_name()`.
 
