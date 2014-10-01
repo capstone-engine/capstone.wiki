@@ -8,6 +8,10 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- Updated cores of all architectures to upstream (LLVM), added a lot of new instructions.
+
+- **PPC**: support a lot of alias instructions (this feature is unavailable in upstream LLVM)
+
 - **API**: rename the API `cs_disasm_ex()` to `cs_disasm()`. Still support `cs_disasm_ex()`, but marked it as deprecated - to be removed in some future version.
 
 - **OSX build/install**: now `make.sh` builds & installs universal binaries for x86 and x86_64 Mac. Install go into `/usr/local` rather than `/usr`, thus integrate better with XCode.
