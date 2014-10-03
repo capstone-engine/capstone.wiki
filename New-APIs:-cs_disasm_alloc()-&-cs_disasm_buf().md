@@ -20,7 +20,7 @@ size_t cs_disasm_buf(csh handle,
                 cs_insn **insn);
 ```
 
-Sample code will be like (pseudo)
+Sample code will be like below (C-pseudo)
 
 ```
 if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
