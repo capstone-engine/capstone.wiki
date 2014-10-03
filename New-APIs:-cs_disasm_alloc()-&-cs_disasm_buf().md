@@ -6,6 +6,7 @@ This proposal proposes 2 new API:
 
 * `cs_disasm_buf`: disassemble instructions into pre-allocated buffer provided by `cs_disasm_malloc`
 
+---
 Prototype:
 
 ```
@@ -20,6 +21,7 @@ size_t cs_disasm_buf(csh handle,
                 cs_insn **insn);
 ```
 
+---
 Sample code will be like below (C-pseudo)
 
 ```
