@@ -13,7 +13,8 @@ Prototype:
 // pre-allocate memory for @count instructions
 cs_err cs_disasm_malloc(csh handle, size_t count, cs_insn **insn);
 
-// disassemble @count instructions using buffer pre-allocated by cs_disasm_malloc()
+// disassemble @count instructions using buffer pre-allocated
+// by cs_disasm_malloc()
 size_t cs_disasm_buf(csh handle,
                 const uint8_t *code, size_t code_size,
                 uint64_t address,
