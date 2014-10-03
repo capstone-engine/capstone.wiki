@@ -31,5 +31,8 @@ if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
         size -= length;
         address += length;
     }
+
+    // free memory when done
+    cs_free(insns, count);
 }
 ```
