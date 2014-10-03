@@ -55,7 +55,7 @@ This proposal proposes 3 new API:
 
 * `cs_disasm_free`: free memory allocated by `cs_disasm_malloc`. Or we can just use `cs_free(insn, 1)` instead.
 
-* `cs_disasm_iter`: disassemble instructions one instruction into pre-allocated buffer provided by `cs_disasm_malloc`, and update code/size/address at the same time.
+* `cs_disasm_iter`: disassemble one instruction a time into pre-allocated buffer provided by `cs_disasm_malloc`, and update code/size/address at the same time.
 
 ---
 Prototype:
