@@ -1,4 +1,8 @@
-Currently `cs_disasm` API allocate memory for disassembled instructions every time it runs, which is expensive if we need to decode a lot of instructions.
+Currently the API `cs_disasm` allocates memory internally for disassembled instructions, which is expensive if we need to decode a lot of instructions.
+
+Here are some proposals to eliminate this issue to achieve better performance for Capstone.
+
+---
 
 ## Proposal 1
 
