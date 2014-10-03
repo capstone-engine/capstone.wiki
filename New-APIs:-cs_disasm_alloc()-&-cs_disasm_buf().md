@@ -49,9 +49,11 @@ if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
 
 ## Proposal 2 (by Dang Hoang Vu)
 
-This proposal proposes 2 new API:
+This proposal proposes 3 new API:
 
-* `cs_disasm_malloc`: pre-allocate buffer for instructions
+* `cs_disasm_malloc`: pre-allocate buffer for 1 instruction
+
+* `cs_disasm_free`: free memory allocated by `cs_disasm_malloc`. Or we can just use `cs_free(insn, 1)` instead of this.
 
 * `cs_disasm_iter`: disassemble instructions one instruction into pre-allocated buffer provided by `cs_disasm_malloc`, and update code/size/address at the same time.
 
@@ -60,7 +62,7 @@ Prototype:
 
 ```
 // pre-allocate memory for @count instructions
-cs_err cs_disasm_malloc(csh handle, size_t count, cs_insn **insn);
+cs_err cs_disasm_malloc(csh handle, cs_insn **insn);
 
 // disassemble 1 instruction using buffer pre-allocated
 // by cs_disasm_malloc()
@@ -74,13 +76,12 @@ size_t cs_disasm_iter(csh handle,
 Sample code will be like below (C-pseudo)
 
 ```
-if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
-    // mycount < count
-    while(c = cs_disasm_iter(h, &code, &size, &address, &insns)) {
-        // analyze *c* instructions in @insns ...
+if (cs_disasm_malloc(h, &insn) == CS_ERR_OK) {
+    while(c = cs_disasm_iter(h, &code, &size, &address, &insn)) {
+        // analyze instruction in @insn ...
     }
 
     // free memory when done
-    cs_free(insns, count);
+    cs_disasm_free(insn);
 }
 ```
