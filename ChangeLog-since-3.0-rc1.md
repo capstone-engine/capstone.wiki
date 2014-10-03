@@ -1,0 +1,7 @@
+- Properly handle **cs_disasm()** when count is in range [2, 32].
+
+- **PPC**: do not add *CR0* to the operand list as it's not displayed by the disassembly.
+
+- Some optimizations to improve performance of **cs_disasm()** API, especially for Windows platform.
+
+- **X86**: properly calculate absolute addresses for relative CALL & JMP - for AT&T syntax.
