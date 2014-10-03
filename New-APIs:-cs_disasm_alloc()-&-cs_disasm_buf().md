@@ -32,7 +32,7 @@ if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
         // analyze *c* instructions in @insns ...
 
         // then update input code/size/address for the next iteration
-        length = CS_INSN_OFFSET(insn, c);
+        length = CS_INSN_OFFSET(insns, c);
         code += length;
         size -= length;
         address += length;
