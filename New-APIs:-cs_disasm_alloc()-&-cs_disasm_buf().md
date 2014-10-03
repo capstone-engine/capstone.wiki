@@ -25,7 +25,9 @@ Sample code will be like below (C-pseudo)
 ```
 if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
     while(c = cs_disasm_buf(h, code, size, address, count, &insns)) {
-        // analyze instructions in @insns
+        // analyze instructions in @insns ...
+
+        // then update input code/size/address for the next iteration
         length = CS_INSN_OFFSET(insn, c);
         code += length;
         size -= length;
