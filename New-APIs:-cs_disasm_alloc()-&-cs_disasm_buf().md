@@ -28,7 +28,7 @@ if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
         // analyze instructions in @insns
         length = CS_INSN_OFFSET(insn, c);
         code += length;
-        size += length;
+        size -= length;
         address += length;
     }
 }
