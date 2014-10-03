@@ -1,4 +1,4 @@
-Currently cs_disasm() API allocate memory for disassembled instructions every time it runs, which is expensive if we need to decode a lot of instructions.
+Currently `cs_disasm` API allocate memory for disassembled instructions every time it runs, which is expensive if we need to decode a lot of instructions.
 
 This proposal proposes 2 new API:
 
