@@ -51,7 +51,7 @@ if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
 
 ---
 
-## Proposal 2 (by Dang Hoang Vu)
+## Proposal 2 (by @danghvu)
 
 This proposal proposes 3 new API:
 
