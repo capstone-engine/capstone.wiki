@@ -25,7 +25,7 @@ size_t cs_disasm_buf(csh handle,
                 const uint8_t *code, size_t code_size,
                 uint64_t address,
                 size_t count,
-                cs_insn **insn);
+                cs_insn *insn);
 ```
 
 ---
@@ -34,7 +34,7 @@ Sample code will be like below (C-pseudo)
 ```
 if (cs_disasm_malloc(h, count, &insns) == CS_ERR_OK) {
     // mycount <= count
-    while(c = cs_disasm_buf(h, code, size, address, mycount, &insns)) {
+    while(c = cs_disasm_buf(h, code, size, address, mycount, insns)) {
         // analyze *c* instructions in @insns ...
 
         // then update input code/size/address for the next iteration
