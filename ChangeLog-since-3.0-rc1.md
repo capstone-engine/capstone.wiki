@@ -1,3 +1,9 @@
+- **ARM**: add a new field **subtracted** to *cs_arm_op* struct.
+
+- **Xcode**: build libraries/tests using [XCode project](https://github.com/aquynh/capstone/blob/next/xcode/README.md)
+
+- **Ocaml binding**: major update on interface & some important fixes.
+
 - Properly handle **cs_disasm()** when count is in range [2, 32].
 
 - **PPC**: do not add *CR0* to the operand list as it's not displayed by the disassembly.
