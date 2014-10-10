@@ -65,15 +65,15 @@ This proposal proposes 3 new API:
 Prototype:
 
 ```
-// pre-allocate memory for @count instructions
+// pre-allocate memory for 1 instruction
 cs_err cs_disasm_malloc(csh handle, cs_insn **insn);
 
 // disassemble 1 instruction using buffer pre-allocated
 // by cs_disasm_malloc()
-size_t cs_disasm_iter(csh handle,
+bool cs_disasm_iter(csh handle,
                 const uint8_t **code, size_t *code_size,
                 uint64_t *address,
-                cs_insn **insn);
+                cs_insn *insn);
 ```
 
 ---
@@ -81,7 +81,7 @@ Sample code will be like below (C-pseudo)
 
 ```
 if (cs_disasm_malloc(h, &insn) == CS_ERR_OK) {
-    while(c = cs_disasm_iter(h, &code, &size, &address, &insn)) {
+    while(cs_disasm_iter(h, &code, &size, &address, insn)) {
         // analyze instruction in @insn ...
     }
 
