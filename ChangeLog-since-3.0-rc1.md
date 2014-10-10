@@ -1,3 +1,5 @@
+- **Mips**: get rid of *MIPS_REG_PC* register.
+
 - **ARM**: add a new field **subtracted** to *cs_arm_op* struct.
 
 - **Xcode**: build libraries/tests using [XCode project](https://github.com/aquynh/capstone/blob/next/xcode/README.md)
