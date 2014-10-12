@@ -1,3 +1,7 @@
+- **API**: added *cs_disasm_iter* & *cs_malloc* API. See online doc at [http://capstone-engine.org/iteration.html](http://capstone-engine.org/iteration.html)
+
+- **Mips**: removed the ABI-only mode *CS_MODE_N64*.
+
 - **Mips**: get rid of *MIPS_REG_PC* register.
 
 - **ARM**: add a new field **subtracted** to *cs_arm_op* struct.
