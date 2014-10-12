@@ -1,4 +1,4 @@
-- **API**: added *cs_disasm_iter* & *cs_malloc* API. See online doc at [http://capstone-engine.org/iteration.html](http://capstone-engine.org/iteration.html)
+- **API**: new API **cs_disasm_iter** & **cs_malloc**. See online doc at [http://capstone-engine.org/iteration.html](http://capstone-engine.org/iteration.html)
 
 - **Mips**: removed the ABI-only mode *CS_MODE_N64*.
 
