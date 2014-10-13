@@ -16,6 +16,6 @@
 
 - **PPC**: print *absolute address* rather than relative address for some relative branch instructions.
 
-- Some optimizations to improve performance of **cs_disasm()** API, especially for *Windows* platform.
+- Some optimizations to improve performance of **cs_disasm()**, especially for *Windows* platform.
 
 - **X86**: properly calculate absolute addresses for relative CALL & JMP - for AT&T syntax.
