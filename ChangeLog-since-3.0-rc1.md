@@ -14,7 +14,7 @@
 
 - **PPC**: do not add *CR0* to the operand list as it's not displayed by the disassembly.
 
-- **PPC**: print absolute address rather than relative address for relative branch instructions.
+- **PPC**: print *absolute address* rather than relative address for some relative branch instructions.
 
 - Some optimizations to improve performance of **cs_disasm()** API, especially for *Windows* platform.
 
