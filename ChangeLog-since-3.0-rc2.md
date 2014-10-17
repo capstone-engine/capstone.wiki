@@ -1,1 +1,1 @@
-**PPC**: add new operand type PPC_OP_CRX.
+**PPC**: add new operand type *PPC_OP_CRX*.
