@@ -1,7 +1,7 @@
-**ARM**: instructions *B*, *BL*, *BX*, *BLX*, *BXJ* belong to *ARM_GRP_JUMP* group.
+- **ARM**: instructions *B*, *BL*, *BX*, *BLX*, *BXJ* belong to *ARM_GRP_JUMP* group.
 
-**X86**: remove bogus instructions *X86_INS_REP/REPNE/LOCK* (*x8.h*). 
+- **X86**: remove bogus instructions *X86_INS_REP/REPNE/LOCK* (*x8.h*). 
 
-**X86**: added prefixed symbols *X86_PREFIX_REP/REPNE/LOCK/CS/DS/SS/FS/GS/ES/OPSIZE/ADDRSIZE* (*x86.h*)
+- **X86**: added prefixed symbols *X86_PREFIX_REP/REPNE/LOCK/CS/DS/SS/FS/GS/ES/OPSIZE/ADDRSIZE* (*x86.h*)
 
-**PPC**: add new operand type *PPC_OP_CRX*.
+- **PPC**: add new operand type *PPC_OP_CRX*.
