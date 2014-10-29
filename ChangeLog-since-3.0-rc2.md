@@ -1,3 +1,5 @@
+- **Mips**: properly handle modes *MIPS32R6* & *MICRO*.
+
 - **ARM**: instructions *B*, *BL*, *BX*, *BLX*, *BXJ* belong to *ARM_GRP_JUMP* group.
 
 - **X86**: remove bogus instructions *X86_INS_REP/REPNE/LOCK* (*x8.h*). 
