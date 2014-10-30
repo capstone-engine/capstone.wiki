@@ -1,3 +1,5 @@
+- Fix an overflow bug in *fill_insn()* in *cs.c*.
+
 - **Mips**: properly handle modes *MIPS32R6* & *MICRO*.
 
 - **ARM**: instructions *B*, *BL*, *BX*, *BLX*, *BXJ* belong to *ARM_GRP_JUMP* group.
