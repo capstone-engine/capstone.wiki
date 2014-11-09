@@ -1,3 +1,9 @@
+**Mips**: handle Mips32R6 mode properly.
+
+**Arm64**
+  - Print shifter in decimal mode. This is to be consistent with ARM engine 
+  - Add missing commas in SBFIZ/UBFIZ/SBFX/UBFX instructions
+
 **X86**: handle 3DNow instruction *FEMMS*.
 
 **X86**: More friendly output for some instructions.
