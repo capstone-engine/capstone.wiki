@@ -1,4 +1,4 @@
-**ARM**: support new mode *CS_MODE_V8* for Armv8 A32 encodings.
+**ARM**: support new mode *CS_MODE_V8* for Armv8 A32 encodings. (see commit https://github.com/aquynh/capstone/commit/c942f22a095fa5117fba8d2227cc1465aa2202c2)
 
 **Mips**: handle Mips32R6 mode properly.
 
