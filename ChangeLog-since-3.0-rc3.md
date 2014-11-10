@@ -1,3 +1,5 @@
+**ARM**: support new mode *CS_MODE_V8* for Armv8 A32 encodings.
+
 **Mips**: handle Mips32R6 mode properly.
 
 **Arm64**:
