@@ -7,6 +7,7 @@
   - Print absolute address for *Bxx* & *CALL* instructions (rather than relative address).
 
 **ARM**: 
+  - New field *mem_barrier* in *cs_arm* struct.
   - Support new mode *CS_MODE_V8* for *Armv8 A32* encodings. (see [this commit](https://github.com/aquynh/capstone/commit/c942f22a095fa5117fba8d2227cc1465aa2202c2))
   - Print floating point number in *%e* format.
   - Print some special registers in lowercase (so to be consistent)
