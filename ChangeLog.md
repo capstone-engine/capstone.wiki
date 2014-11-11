@@ -8,6 +8,14 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+- [ChangeLog since 3.0-rc3](https://github.com/aquynh/capstone/wiki/ChangeLog-since-3.0-rc3)
+
+- [ChangeLog since 3.0-rc2](https://github.com/aquynh/capstone/wiki/ChangeLog-since-3.0-rc2)
+
+- [ChangeLog since 3.0-rc1](https://github.com/aquynh/capstone/wiki/ChangeLog-since-3.0-rc1)
+
+**Below is the ChangeLog since 2.1.2 to 3.0-rc1**
+
 - Updated cores of all architectures to upstream (LLVM), added a lot of new instructions.
 
 - **PPC**: support a lot of alias instructions (this feature is unavailable in upstream LLVM)
