@@ -28,4 +28,3 @@
   - Fix CRC32 instruction.
   - Handle 3DNow instruction *FEMMS*.
   - More friendly disassembly for jmp16i (in the form segment:offset)
-  - 
