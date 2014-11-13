@@ -14,6 +14,7 @@
   - Print immediate in positive form for *AND/ORR/EOR/BIC* instructions
 
 **Mips**: 
+  - Fix J/JAL target address calculation.
   - Handle Mips32R6 mode properly.
   - Fix some Mips64 instructions.
   - **CS_MODE_MIPS32R6** is now the independent mode (see [this commit](https://github.com/aquynh/capstone/commit/0d97a3b3aa2b2ba34ab25bfb4d44525e71f6ac97)), so there is no need to combine with CS_MODE_32 anymore, like below:
