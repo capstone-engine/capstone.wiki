@@ -1,3 +1,5 @@
+Get the latest code from our **next** branch at https://github.com/aquynh/capstone
+
 **PPC**:
   - Do not print a dot in front of absolute address.
   - Fix *MR* instruction.
