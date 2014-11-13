@@ -17,9 +17,11 @@
   - Fix J/JAL target address calculation.
   - Handle Mips32R6 mode properly.
   - Fix some Mips64 instructions.
-  - **CS_MODE_MIPS32R6** is now the independent mode (see [this commit](https://github.com/aquynh/capstone/commit/0d97a3b3aa2b2ba34ab25bfb4d44525e71f6ac97)), so there is no need to combine with CS_MODE_32 anymore, like below:
+  - **CS_MODE_MIPS32R6** is now the independent mode (see [this commit](https://github.com/aquynh/capstone/commit/0d97a3b3aa2b2ba34ab25bfb4d44525e71f6ac97)), so there is no need to combine with *CS_MODE_32* anymore (like `CS_MODE_32+CS_MODE_MIPS32R6`), but rather simple like below:
 
-    cs_open(CS_ARCH_MIPS, CS_MODE_MIPS32R6);
+```
+      cs_open(CS_ARCH_MIPS, CS_MODE_MIPS32R6);
+```
 
   - new modes **CS_MODE_MIPS32** & **CS_MODE_MIPS64** to use with Mips (instead of *CS_MODE_32* & *CS_MODE_64*). however, these 2 new modes are aliases of *CS_MODE_32* & *CS_MODE_64*, no old code is broken. however, old code should be modified to use new modes, like in [this commit](https://github.com/aquynh/capstone/commit/84df600944aa909a0fd27aded03fd2cc8b757474)
 
