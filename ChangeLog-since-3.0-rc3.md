@@ -29,6 +29,8 @@ Get the latest code from our **next** branch at https://github.com/aquynh/capsto
 
 
 **Arm64**:
+  - ADRP print out absolute address (instead of relative offset).
+  - *imm* field of *cs_arm64_op* has type *int64_t* (instead of *int32_t*)
   - Print shifter in decimal mode. This is to be consistent with ARM engine 
   - Add missing commas in *SBFIZ/UBFIZ/SBFX/UBFX* instructions
   - print immediate in hexa for binary bitwise arith instructions: *AND/ORR/EOR/TST*.
