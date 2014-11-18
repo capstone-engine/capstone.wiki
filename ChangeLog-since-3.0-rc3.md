@@ -38,7 +38,7 @@ Get the latest code from our **next** branch at https://github.com/aquynh/capsto
 **X86**: More friendly output for some instructions.
   - `RET imm16` always prints out positive number.
   - Always print out immediate as positive number for *AND*/*OR*/*XOR*.
-  - Print negative number if possible in memory reference address.
+  - Print number in positive form in memory reference address.
   - Fix *CRC32* instruction.
   - Handle 3DNow instruction *FEMMS*.
   - More friendly disassembly for *JMP16i* (in the form *segment*:*offset*)
