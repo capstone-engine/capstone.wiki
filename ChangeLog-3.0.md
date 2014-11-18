@@ -1,3 +1,5 @@
+*Below is the ChangeLog for v3.0. For more details, see the links at the bottom*.
+
 - **API**
   - New API **cs_disasm_iter** & **cs_malloc**. See online doc at [http://capstone-engine.org/iteration.html](http://capstone-engine.org/iteration.html)
   - Renamed API *cs_disasm_ex* to **cs_disasm** (*cs_disasm_ex* is still supported, but marked obsolete to be removed in future)
@@ -50,3 +52,15 @@
 - Build libraries/tests using [XCode project](https://github.com/aquynh/capstone/blob/next/xcode/README.md)
 
 - Much faster, while consuming less memory for all architectures.
+
+---
+More details on the changes since 2.1.2 to 3.0-rc3:
+
+- [ChangeLog since 3.0-rc3](https://github.com/aquynh/capstone/wiki/ChangeLog-since-3.0-rc3)
+
+- [ChangeLog since 3.0-rc2](https://github.com/aquynh/capstone/wiki/ChangeLog-since-3.0-rc2)
+
+- [ChangeLog since 3.0-rc1](https://github.com/aquynh/capstone/wiki/ChangeLog-since-3.0-rc1)
+
+- [ChangeLog since 2.1.2 to 3.0-rc1](https://github.com/aquynh/capstone/wiki/ChangeLog-from-2.1.2-to-3.0-rc1)
+
