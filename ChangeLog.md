@@ -1,4 +1,4 @@
-(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-2.1.2) for the detailed changelog of v2.1.2)
+(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0) for the detailed changelog of v3.0)
 
 This page details all the changes in the [**next**](https://github.com/aquynh/capstone/tree/next) branch, against the **master** branch. This *next* branch will become the _next version_, and will be merged into the *master* branch when next version is released.
 
