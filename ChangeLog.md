@@ -12,7 +12,7 @@ Changes for 3.x versions will be listed here ...
 
 ---
 
-## Checkout -next branch
+### Checkout -next branch
 
 
 To checkout **next** branch, simply do this:
