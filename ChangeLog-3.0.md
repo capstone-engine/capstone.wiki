@@ -19,14 +19,13 @@
 
   - **X86**
     - *X86* engine is mature & handles all the *malware tricks* (that we are aware of).
-    - Handle *3DNow* instructions.
     - Added a lot of new instructions (such as *AVX512*, *3DNow*, etc).
     - Add prefixed symbols *X86_PREFIX_REP/REPNE/LOCK/CS/DS/SS/FS/GS/ES/OPSIZE/ADDRSIZE* (*x86.h*).
     - Print immediate in positive form & hexadecimal for *AND*/*OR*/*XOR* instructions.
     - More friendly disassembly for *JMP16i* (in the form *segment*:*offset*)
 
   - **Mips**
-    - Engine added supports for new hardware modes: *Mips32R6* & *MipsGP64*.
+    - Engine added supports for new hardware modes: *Mips32R6* (*CS_MODE_MIPS32R6) & *MipsGP64* (*CS_MODE_MIPSGP64).
     - Removed the ABI-only mode *CS_MODE_N64*.
     - New modes **CS_MODE_MIPS32** & **CS_MODE_MIPS64** (instead of *CS_MODE_32* & *CS_MODE_64*).
 
