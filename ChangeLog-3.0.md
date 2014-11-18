@@ -35,7 +35,7 @@
     - Print immediate in positive form & hexadecimal for *AND/ORR/EOR/BIC* instructions
 
   - **ARM64**
-    - Print immediate in hexadecimal for binary bitwise binary instructions: *AND/ORR/EOR/TST*.
+    - Print immediate in hexadecimal for *AND/ORR/EOR/TST* instructions.
 
   - **PowerPC**
     - Do not print a dot in front of absolute address.
