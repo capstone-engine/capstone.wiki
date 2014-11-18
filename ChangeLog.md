@@ -7,7 +7,9 @@ The latest *next* code can be directly retrieved from [https://github.com/aquynh
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
 ---
-- Changes for 3.x versions will be listed here ...
+
+Changes for 3.x versions will be listed here ...
+
 ---
 
 ## Checkout -next branch
