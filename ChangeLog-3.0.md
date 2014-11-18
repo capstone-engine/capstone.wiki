@@ -20,7 +20,7 @@
   - **X86**
     - *X86* engine is mature & handles all the *malware tricks* (that we are aware of).
     - Handle *3DNow* instructions.
-    - Added a lot of new instructions (such as AVX512).
+    - Added a lot of new instructions (such as *AVX512*, *3DNow*, etc).
     - Add prefixed symbols *X86_PREFIX_REP/REPNE/LOCK/CS/DS/SS/FS/GS/ES/OPSIZE/ADDRSIZE* (*x86.h*).
     - Print immediate in positive form & hexadecimal for *AND*/*OR*/*XOR* instructions.
     - More friendly disassembly for *JMP16i* (in the form *segment*:*offset*)
