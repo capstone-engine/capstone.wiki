@@ -8,7 +8,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
-Changes for 3.x versions will be listed here ...
+**Python**
+- Export generic operand types & groups (CS_OP_xxx & CS_GRP_xxx)
 
 ---
 
