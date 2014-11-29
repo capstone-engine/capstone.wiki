@@ -8,6 +8,14 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+**Arm**
+- alias LDR instruction with operands '[sp], 4' to POP.
+- print immediate operand of MVN instruction in positive hexadecimal form.
+
+**PPC**
+- populate slwi/srwi instruction details with SH operand
+
+
 **Python**
 - Export generic operand types & groups (CS_OP_xxx & CS_GRP_xxx)
 
