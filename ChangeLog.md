@@ -8,6 +8,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+**X86**:
+- MOV32ms should reference *word* rather than *dword*.
+
 **Arm**
 - alias LDR instruction with operands '[sp], 4' to POP.
 - print immediate operand of MVN instruction in positive hexadecimal form.
