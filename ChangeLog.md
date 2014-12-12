@@ -18,11 +18,11 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - print immediate operand of MVN instruction in positive hexadecimal form.
 
 **PPC**
-- populate slwi/srwi instruction details with SH operand
+- populate *SLWI*/*SRWI* instruction details with SH operand
 
 
 **Python**
-- Export generic operand types & groups (CS_OP_xxx & CS_GRP_xxx)
+- Export generic operand types & groups (*CS_OP_xxx* & *CS_GRP_xxx*)
 
 ---
 
