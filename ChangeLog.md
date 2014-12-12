@@ -9,7 +9,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **X86**:
-- MOV32ms should reference *word* rather than *dword*.
+- Reverse order of operands in some alias *IMUL* instructions for Intel syntax.
+- Add missing operands in detail mode for *PUSH <segment>*, *POP <segment>*, *IN/OUT reg, reg*
+- *MOV32ms* & *MOV32sm* should reference *word* rather than *dword*.
 
 **Arm**
 - alias LDR instruction with operands '[sp], 4' to POP.
