@@ -14,11 +14,11 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - *MOV32ms* & *MOV32sm* should reference *word* rather than *dword*.
 
 **Arm**
-- alias LDR instruction with operands '[sp], 4' to POP.
-- print immediate operand of MVN instruction in positive hexadecimal form.
+- alias *LDR* instruction with operands *[sp], 4* to *POP*.
+- print immediate operand of *MVN* instruction in positive hexadecimal form.
 
 **PPC**
-- populate *SLWI*/*SRWI* instruction details with SH operand
+- populate *SLWI*/*SRWI* instruction details with *SH* operand
 
 
 **Python**
