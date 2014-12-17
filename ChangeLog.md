@@ -24,7 +24,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **PPC**
 - fix some compilation bugs when *DIET* mode is enable.
-- populate *SLWI*/*SRWI* instruction details with *SH* operand
+- populate *SLWI*/*SRWI* instruction details with *SH* operand.
 
 
 **Python**
