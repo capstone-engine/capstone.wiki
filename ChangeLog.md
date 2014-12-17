@@ -15,11 +15,15 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add missing operands in detail mode for *PUSH <segment>*, *POP <segment>*, *IN/OUT reg, reg*
 - *MOV32ms* & *MOV32sm* should reference *word* rather than *dword*.
 
+**Arm64**
+- set absolute (rather than relative) address for instructions *B*, *BL*, *CBNZ*.
+
 **Arm**
 - alias *LDR* instruction with operands *[sp], 4* to *POP*.
 - print immediate operand of *MVN* instruction in positive hexadecimal form.
 
 **PPC**
+- fix some compilation bugs when *DIET* mode is enable.
 - populate *SLWI*/*SRWI* instruction details with *SH* operand
 
 
