@@ -11,7 +11,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 **X86**:
 - Instruction with length *> 15* is consider *invalid*.
 - Handle some tricky encodings for instructions *MOVSXD*, *FXCH*, *FCOM*, *FCOMP*, *FSTP*, *FSTPNCE*, *NOP*.
-- Handle some tricky code for some X86_64 instructions with *REX* prefix.
+- Handle some tricky code for some *X86_64* instructions with *REX* prefix.
 - Reverse order of operands in some alias *IMUL* instructions for Intel syntax.
 - Add missing operands in detail mode for *PUSH <segment>*, *POP <segment>*, *IN/OUT reg, reg*
 - *MOV32ms* & *MOV32sm* should reference *word* rather than *dword*.
