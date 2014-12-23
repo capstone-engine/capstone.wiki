@@ -17,7 +17,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - *MOV32ms* & *MOV32sm* should reference *word* rather than *dword*.
 
 **Arm64**
-- set absolute (rather than relative) address for instructions *B*, *BL*, *CBNZ*.
+- print absolute (rather than relative) address for instructions *B*, *BL*, *CBNZ*, *ADR*.
 
 **Arm**
 - alias *LDR* instruction with operands *[sp], 4* to *POP*.
