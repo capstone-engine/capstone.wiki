@@ -9,7 +9,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **X86**:
-- Handle REX prefix properly for *segment*/*MMX* related instructions (*x86_64*)
+- Handle undocumented immediates for *SSE*'s *(V)cmpps/pd/ss/sd* instructions.
+- Print LJUMP without * as prefix for Intel syntax.
+- Handle REX prefix properly for *segment*/*MMX* related instructions (*x86_64*).
 - Instruction with length *> 15* is consider *invalid*.
 - Handle some tricky encodings for instructions *MOVSXD*, *FXCH*, *FCOM*, *FCOMP*, *FSTP*, *FSTPNCE*, *NOP*.
 - Handle some tricky code for some *X86_64* instructions with *REX* prefix.
