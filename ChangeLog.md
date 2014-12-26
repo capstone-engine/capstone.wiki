@@ -9,7 +9,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **X86**:
-- Handle undocumented immediates for *SSE*'s *(V)cmpps/pd/ss/sd* instructions.
+- Handle undocumented immediates for *SSE*'s *(V)CMPPS/PD/SS/SD* instructions.
 - Print LJUMP without * as prefix for Intel syntax.
 - Handle REX prefix properly for *segment*/*MMX* related instructions (*x86_64*).
 - Instruction with length *> 15* is consider *invalid*.
