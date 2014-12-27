@@ -9,8 +9,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **X86**:
-- Remove dead *SSE_CC* constants.
-- Add new registers *DR8*-*DR15*.
+- Properly handle instructions using *CR9*~*CR15* registers.
+- Remove dead *SSE_CC* constants. // 4.0
+- Add new registers *DR8*-*DR15*. // 4.0
 - New undocumented instructions *fdisi8087_nop*, *feni8087_nop* & *ffreep*.
 - Handle undocumented immediates for *SSE*'s *(V)CMPPS/PD/SS/SD* instructions.
 - Print *LJUMP*/*LCALL* without * as prefix for Intel syntax.
