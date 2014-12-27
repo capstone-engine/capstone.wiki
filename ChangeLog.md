@@ -23,16 +23,16 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - *MOV32ms* & *MOV32sm* should reference *word* rather than *dword*.
 
 **Arm64**
-- print absolute (rather than relative) address for instructions *B*, *BL*, *CBNZ*, *ADR*.
+- Print absolute (rather than relative) address for instructions *B*, *BL*, *CBNZ*, *ADR*.
 
 **Arm**
 - *BL* & *BLX* do not read *SP*, but *PC* register. 
-- alias *LDR* instruction with operands *[sp], 4* to *POP*.
-- print immediate operand of *MVN* instruction in positive hexadecimal form.
+- Alias *LDR* instruction with operands *[sp], 4* to *POP*.
+- Print immediate operand of *MVN* instruction in positive hexadecimal form.
 
 **PPC**
-- fix some compilation bugs when *DIET* mode is enable.
-- populate *SLWI*/*SRWI* instruction details with *SH* operand.
+- Fix some compilation bugs when *DIET* mode is enable.
+- Populate *SLWI*/*SRWI* instruction details with *SH* operand.
 
 
 **Python**
