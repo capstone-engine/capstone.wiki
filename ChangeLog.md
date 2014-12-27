@@ -26,6 +26,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - print absolute (rather than relative) address for instructions *B*, *BL*, *CBNZ*, *ADR*.
 
 **Arm**
+- *BL* & *BLX* do not read *SP*, but *PC* register. 
 - alias *LDR* instruction with operands *[sp], 4* to *POP*.
 - print immediate operand of *MVN* instruction in positive hexadecimal form.
 
