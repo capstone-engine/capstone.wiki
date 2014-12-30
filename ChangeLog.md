@@ -9,6 +9,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **X86**:
+- Handle the opcode `0x82` (non-64bit instructions)
 - Properly handle instructions using *CR9*~*CR15* registers.
 - Remove dead *SSE_CC* constants. // 4.0
 - Add new registers *DR8*-*DR15*. // 4.0
