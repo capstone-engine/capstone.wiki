@@ -37,6 +37,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 
 **Python**
+- Fix a NULL memory access issue when SKIPDATA & Detail modes are enable at the same time. 
 - Fix a memory leaking bug when  when we stop enumeration over the disassembled instructions prematurely.
 - Export generic operand types & groups (*CS_OP_xxx* & *CS_GRP_xxx*).
 
