@@ -15,6 +15,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add new registers *DR8*-*DR15*.
 - New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
 
+**Python**:
+- Fix a Cython bug when *CsInsn.bytes* returns a shorten array of bytes.
+
 ---
 
 ### Checkout -next branch
