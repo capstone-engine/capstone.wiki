@@ -8,7 +8,15 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
+**Arm64**:
+- *BL* & *BLR* instructions do not read *SP* register.
+
+**Arm**:
+- Add *lshift* field to *arm_op_mem*.
+
 **X86**:
+- Add prefix constant *REPE* (= *REP*).
+- Properly handle LOCK, REP, REPE & REPNE prefixes.
 - Handle the opcode `0x82` (non-64bit instructions).
 - Properly handle instructions using *CR9*~*CR15* registers.
 - Remove dead *SSE_CC* constants.
