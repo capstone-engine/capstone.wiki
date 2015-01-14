@@ -12,6 +12,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - *BL* & *BLR* instructions do not read *SP* register.
 
 **Arm**:
+- Instructions *ADC* & *SBC* do not update flags.
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
