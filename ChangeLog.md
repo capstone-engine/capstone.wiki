@@ -26,6 +26,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Python**:
 - Fix a Cython bug when *CsInsn.bytes* returns a shorten array of bytes.
+- Fixed a memory leak for *Cython* disasm functions when we immaturely quit the enumeration of disassembled instructions.
 
 ---
 
