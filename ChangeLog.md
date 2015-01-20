@@ -1,4 +1,4 @@
-(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.1) for the detailed changelog of v3.0.1)
+(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.1-RC2) for the detailed changelog of v3.0.1)
 
 This page details all the changes in the [**next**](https://github.com/aquynh/capstone/tree/next) branch, against the **master** branch. This *next* branch will become the _next version_, and will be merged into the *master* branch when next version is released.
 
@@ -8,25 +8,16 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 ---
 
-**Arm64**:
-- *BL* & *BLR* instructions do not read *SP* register.
-
 **Arm**:
-- Instructions *ADC* & *SBC* do not update flags.
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
 - Add prefix constant *REPE* (= *REP*).
-- Properly handle LOCK, REP, REPE & REPNE prefixes.
 - Handle the opcode `0x82` (non-64bit instructions).
 - Properly handle instructions using *CR9*~*CR15* registers.
 - Remove dead *SSE_CC* constants.
 - Add new registers *DR8*-*DR15*.
 - New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
-
-**Python**:
-- Fix a Cython bug when *CsInsn.bytes* returns a shorten array of bytes.
-- Fixed a memory leak for *Cython* disasm functions when we immaturely quit the enumeration of disassembled instructions.
 
 ---
 
