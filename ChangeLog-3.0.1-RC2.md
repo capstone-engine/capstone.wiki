@@ -1,4 +1,4 @@
-This is the changelog for version 3.0.1-rc2. (Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.1-R1) for the detailed changelog of v3.0.1-rc1)
+This is the changelog for version *3.0.1-rc2*. (Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.1-RC1) for the detailed changelog of v3.0.1-rc1)
 
 NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
 
