@@ -1,10 +1,18 @@
-(Please [contact us](http://capstone-engine.org/contact.html) if you can help on this work).
+## Short version
 
----
+This new API can tell you that this X86 instruction 
+
+    ADD EAX, EBX
+
+would read registers `EAX` & `EBX`, and also modifies `EAX` & `EFLAGS`. 
+
+Our intention is to have this API supported all *8 architectures*, but there is a lot of work, so please [contact us](http://capstone-engine.org/contact.html) if you can help on this API. 
+
+## Long version
 
 At the moment, Capstone can provide the list of registers *implicitly read/written* by disassembled instructions (see this [C tutorial](http://capstone-engine.org/lang_c.html), section *3*). But this is not enough, as we always want to know about *all registers* being **accessed**, not only the *implicit* ones.
 
-Here is a feature that has been requested by many people for the next version of Capstone (v4.0): a new API that lists all the registers **explicitly read** or **written** by disassembled instruction.
+Here is a feature that has been requested by many people for the next version of Capstone (v4.0): a new API that lists all the registers **explicitly read** or **written** by disassembled instruction. Information like this is very helpful to build binary analysis tools.
 
 For example, this X86 instruction:
 
