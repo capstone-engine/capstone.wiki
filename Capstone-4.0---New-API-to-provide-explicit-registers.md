@@ -34,4 +34,4 @@ which means the first operand (`EAX`) is *read & written*, the second operand (`
 
 **The question is: how to have this mapping table? Unfortunately, the only answer is that we have to manually fill in the table for each single register. And to be complete, this must be done for all the 8 architectures supported by Capstone**.
 
-**This is a lot of labor hard work, so if you can and willing to help to make this API, please [contact us](http://capstone-engine.org/contact.html)**.
+**This is a lot of labor hard work, so if you can and are willing to help to make this API, please [contact us](http://capstone-engine.org/contact.html)**.
