@@ -16,7 +16,9 @@ You can see that combining with existing information about *implicit* registers 
 
 To provide this information, we need **a big table** that maps each instruction to an array reflecting attributes `READ`, `WRITE` or `READ_WRITE` (meaning both *read & write* to the same operand)
 
-This new feature requires huge work: our job is to fill in the information into the mapping table for each instruction: each line in this table is actually an array. take the above example `ADD EAX, EBX`, we have this line:
+This new feature requires huge work: our job is to fill in the information into the mapping table for each instruction, in which each line in this table is actually an array.
+
+Take the above example `ADD EAX, EBX`, we have this line:
 
     { 0 },  /* X86_ADD32rr, X86_INS_ADD: add{l}     $src1, $src2 */
 
