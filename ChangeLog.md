@@ -19,7 +19,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add new registers *DR8*-*DR15*.
 - New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
 
-**MSVC**
+**MSVC**:
 - Compile `capstone.dll` with static runtime MSVCR built in.
 
 ---
