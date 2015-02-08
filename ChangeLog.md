@@ -9,7 +9,6 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Arm**:
-- Some load/store instructions (*LDR*, *SDR*, *LDC*, *STC* & variants) do *writeback*.
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
@@ -20,8 +19,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add new registers *DR8*-*DR15*.
 - New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
 
-**Python**
-- Fix *cs_disasm_quick()*, so it is possible to enumerate the list of returned instructions.
+**MSVC**
+- Compile `capstone.dll` with static runtime MSVCR built in.
 
 ---
 
