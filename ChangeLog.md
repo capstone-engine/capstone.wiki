@@ -12,6 +12,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
+- Fix operand size of instructions with operand `PTR []`
 - Add prefix constant *REPE* (= *REP*).
 - Handle the opcode `0x82` (non-64bit instructions).
 - Properly handle instructions using *CR9*~*CR15* registers.
