@@ -23,6 +23,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 **MSVC**:
 - Compile `capstone.dll` with static runtime MSVCR built in.
 
+**Python**:
+- Fix a compiling issue of *Cython* binding with *gcc 4.9*.
+
 ---
 
 ### Checkout -next branch
