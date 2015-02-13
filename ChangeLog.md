@@ -12,6 +12,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
+- *REPNE* prefix can go with *STOS* & *MOVS* instructions.
 - Fix a compilation bug for *X86_REDUCE* mode.
 - Fix operand size of instructions with operand `PTR []`
 - Add prefix constant *REPE* (= *REP*).
