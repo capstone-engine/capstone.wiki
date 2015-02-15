@@ -9,6 +9,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Arm**:
+- Fix a bug where `arm_op_mem.disp` is wrongly calculated (in *DETAIL* mode).
 - Fix a bug when handling the *If-Then* block.
 - Add *lshift* field to *arm_op_mem*.
 
