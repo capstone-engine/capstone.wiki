@@ -11,6 +11,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 **Library**:
 - On *nix, only export symbols that are part of the API (instead of all the internal symbols).
 
+**Mips**:
+- Sanity check for the input size for *MIPS64* mode.
+
 **Arm**:
 - Fix a bug where `arm_op_mem.disp` is wrongly calculated (in *DETAIL* mode).
 - Fix a bug when handling the *If-Then* block.
