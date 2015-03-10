@@ -15,6 +15,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Fix a bug when handling the *If-Then* block.
 
 **X86**:
+- Fix implicit registers read/written & instruction groups of some instructions.
 - More flexible on the order of prefixes, so better handle some tricky instructions.
 - *REPNE* prefix can go with *STOS* & *MOVS* instructions.
 - Fix a compilation bug for *X86_REDUCE* mode.
