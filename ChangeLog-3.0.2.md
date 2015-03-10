@@ -5,6 +5,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Library**:
+- Optimize on some internal ARM struct to reduce the library size by around 40KB.
 - On *nix, only export symbols that are part of the API (instead of all the internal symbols).
 
 **Mips**:
