@@ -16,6 +16,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Fix a bug when handling the *If-Then* block.
 
 **X86**:
+- Do not consider *0xF2* as *REPNE* prefix if it is a part of instruction encoding.
 - Fix implicit registers read/written & instruction groups of some instructions.
 - More flexible on the order of prefixes, so better handle some tricky instructions.
 - *REPNE* prefix can go with *STOS* & *MOVS* instructions.
