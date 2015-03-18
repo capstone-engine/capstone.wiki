@@ -22,15 +22,11 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Arm**:
 - Update core with *2* instructions added.
-- Fix a bug where `arm_op_mem.disp` is wrongly calculated (in *DETAIL* mode).
-- Fix a bug when handling the *If-Then* block.
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
 - Correct the size of immediate operand for instruction *CMP8i8*.
 - Update core with *46* instructions added.
-- More flexible on the order of prefixes, so better handle some tricky instructions.
-- *REPNE* prefix can go with *STOS* & *MOVS* instructions.
 - Fix a compilation bug for *X86_REDUCE* mode.
 - Fix operand size of instructions with operand `PTR []`
 - Add prefix constant *REPE* (= *REP*).
