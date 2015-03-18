@@ -27,6 +27,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add *lshift* field to *arm_op_mem*.
 
 **X86**:
+- Correct the size of immediate operand for instruction *CMP8i8*.
 - Update core with *46* instructions added.
 - More flexible on the order of prefixes, so better handle some tricky instructions.
 - *REPNE* prefix can go with *STOS* & *MOVS* instructions.
@@ -39,11 +40,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add new registers *DR8*-*DR15*.
 - New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
 
-**MSVC**:
-- Compile `capstone.dll` with static runtime MSVCR built in.
-
 **Python**:
-- Fix a compiling issue of *Cython* binding with *gcc 4.9*.
+- Properly support *Cygwin* in *setup.py*.
 
 ---
 
