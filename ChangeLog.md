@@ -13,6 +13,18 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - *pkg-config* is consistent with installation.
 - On *nix, only export symbols that are part of the API (instead of all the internal symbols).
 
+**X86**:
+- Correct the size of immediate operand for instruction *CMP8i8*.
+- Update core with *46* instructions added (including latest extensions from *Broadwell CPU*).
+- Fix a compilation bug for *X86_REDUCE* mode.
+- Fix operand size of instructions with operand `PTR []`
+- Add prefix constant *REPE* (= *REP*).
+- Handle the opcode `0x82` (non-64bit instructions).
+- Properly handle instructions using *CR9*~*CR15* registers.
+- Remove dead *SSE_CC* constants.
+- Add new registers *DR8*-*DR15*.
+- New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
+
 **PowerPC**:
 - Update core with *164* instructions added (with new *QPX* extension).
 
@@ -23,18 +35,6 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 **Arm**:
 - Update core with *2* instructions added.
 - Add *lshift* field to *arm_op_mem*.
-
-**X86**:
-- Correct the size of immediate operand for instruction *CMP8i8*.
-- Update core with *46* instructions added.
-- Fix a compilation bug for *X86_REDUCE* mode.
-- Fix operand size of instructions with operand `PTR []`
-- Add prefix constant *REPE* (= *REP*).
-- Handle the opcode `0x82` (non-64bit instructions).
-- Properly handle instructions using *CR9*~*CR15* registers.
-- Remove dead *SSE_CC* constants.
-- Add new registers *DR8*-*DR15*.
-- New undocumented instructions *FDISI8087_NOP*, *FENI8087_NOP* & *FFREEP*.
 
 **Python**:
 - Properly support *Cygwin* in *setup.py*.
