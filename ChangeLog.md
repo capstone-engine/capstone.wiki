@@ -9,6 +9,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Library**:
+- Fix to make it is possible to compile Capstone with older C compilers, such as the one on Ubuntu 12.04.
 - *make.sh* has been rewritten to be faster & more portable.
 - *pkg-config* is consistent with installation.
 - On *nix, only export symbols that are part of the API (instead of all the internal symbols).
