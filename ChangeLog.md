@@ -15,6 +15,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - On *nix, only export symbols that are part of the API (instead of all the internal symbols).
 
 **X86**:
+- Fixed a segfault on the input of `0xF3`.
 - Properly decode some instructions beginning with *f3* or *660f*, where *f3* & *66* are not prefix. 
 - Correct the size of immediate operand for instruction *CMP8i8*.
 - Update core with *46* instructions added (including latest extensions from *Broadwell CPU*).
