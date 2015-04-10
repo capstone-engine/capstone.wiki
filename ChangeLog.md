@@ -10,6 +10,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Library**:
 - Support to embed into Mac OS X kernel extensions.
+- New API *cs_regs_access()* & access info for instruction operands (see [documentation](http://capstone-engine.org/op_access.html)).
 - Fix to make it is possible to compile Capstone with older C compilers, such as the one on Ubuntu 12.04.
 - *make.sh* has been rewritten to be faster & more portable.
 - *pkg-config* is consistent with installation.
