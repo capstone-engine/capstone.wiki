@@ -41,6 +41,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Update core with *2* instructions added.
 - Add *lshift* field to *arm_op_mem*.
 
+**Sparc**:
+- Improved displacement decoding for sparc banching instructions.
+
 **Python**:
 - *X86Op.avx_zero_mask* now has *c_bool* type, not *c_uint8* type.
 - Properly support *Cygwin* in *setup.py*.
