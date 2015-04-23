@@ -17,6 +17,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 
 **X86**:
+- *cmpxchg16b* is a valid instruction with *LOCK* prefix.
 - Fixed a segfault on the input of `0xF3`.
 - Properly decode some instructions beginning with *f3* or *660f*, where *f3* & *66* are not prefix. 
 - Correct the size of immediate operand for instruction *CMP8i8*.
@@ -38,6 +39,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Sanity check for the input size for *MIPS64* mode.
 
 **Arm**:
+- *BLX* instruction modifies *PC* & *LR* registers.
+- Remove bogus instructions *ASRS*, *LSRS*, *SUBS* and *MOVS*.
 - Update core with *2* instructions added.
 - Add *lshift* field to *arm_op_mem*.
 
