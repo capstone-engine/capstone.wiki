@@ -6,7 +6,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Library**:
 - Support to embed into Mac OS X kernel extensions.
-- Now it is possible to compile Capstone with older C compilers, such as the one on Ubuntu 12.04.
+- Now it is possible to compile Capstone with older C compilers, such as *gcc 4.8* on Ubuntu 12.04.
 
 
 **X86**:
