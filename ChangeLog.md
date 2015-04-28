@@ -10,20 +10,15 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Library**:
 - New option *CS_OPT_MNEMONIC* to customize instruction mnemonics (see [docs](http://capstone-engine.org/mnemonic.html)).
-- Support to embed into Mac OS X kernel extensions.
 - New API *cs_regs_access()* & access info for instruction operands (see [documentation](http://capstone-engine.org/op_access.html)).
-- Fix to make it is possible to compile Capstone with older C compilers, such as the one on Ubuntu 12.04.
 - *make.sh* has been rewritten to be faster & more portable.
 - *pkg-config* is consistent with installation.
 
 
 **X86**:
-- *cmpxchg16b* is a valid instruction with *LOCK* prefix.
-- Fixed a segfault on the input of `0xF3`.
 - Properly decode some instructions beginning with *f3* or *660f*, where *f3* & *66* are not prefix. 
 - Correct the size of immediate operand for instruction *CMP8i8*.
 - Update core with *46* instructions added (including latest extensions from *Broadwell CPU*).
-- Fix a compilation bug for *X86_REDUCE* mode.
 - Fix operand size of instructions with operand `PTR []`
 - Add prefix constant *REPE* (= *REP*).
 - Handle the opcode `0x82` (non-64bit instructions).
@@ -45,12 +40,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Update core with *2* instructions added.
 - Add *lshift* field to *arm_op_mem*.
 
-**Sparc**:
-- Improved displacement decoding for sparc banching instructions.
-
 **Python**:
 - *X86Op.avx_zero_mask* now has *c_bool* type, not *c_uint8* type.
-- Properly support *Cygwin* in *setup.py*.
 
 ---
 
