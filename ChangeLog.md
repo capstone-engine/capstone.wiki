@@ -71,6 +71,13 @@ Then make sure to compile and install new code:
     $ sudo ./make.sh install
 ```
 
+Just in case, always remember to reinstall bindings whenever you update the core to maintain the compatibility between the core & the bindings. For example, with Python binding, do:
+
+```bash
+    $ cd bindings/python
+    $ sudo make install
+```
+
 The *next* branch is frequently updated, so make sure to always get the latest code with:
 
 ```bash
