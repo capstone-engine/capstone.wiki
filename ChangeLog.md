@@ -9,7 +9,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Library**:
-- New option *CS_OPT_MNEMONIC* to customize instruction mnemonics.
+- New option *CS_OPT_MNEMONIC* to customize instruction mnemonics (see [docs](http://capstone-engine.org/mnemonic.html)).
 - Support to embed into Mac OS X kernel extensions.
 - New API *cs_regs_access()* & access info for instruction operands (see [documentation](http://capstone-engine.org/op_access.html)).
 - Fix to make it is possible to compile Capstone with older C compilers, such as the one on Ubuntu 12.04.
