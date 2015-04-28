@@ -20,5 +20,6 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Improved displacement decoding for sparc banching instructions.
 
 **Python**:
+- Fix for Cython so it can properly initialize.
 - *X86Op.avx_zero_mask* now has *c_bool* type, not *c_uint8* type.
 - Properly support compile with *Cygwin* & install binding (*setup.py*).
