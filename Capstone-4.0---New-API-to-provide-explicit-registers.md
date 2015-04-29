@@ -1,3 +1,7 @@
+**Update**: this proposal was done for *X86* & *ARM*. See [http://capstone-engine.org/op_access.html](http://capstone-engine.org/op_access.html).
+
+----
+
 ## Short version
 
 This new API can tell you that this X86 instruction 
