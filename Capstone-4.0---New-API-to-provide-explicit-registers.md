@@ -1,4 +1,8 @@
-**Update**: this proposal was done for *X86* & *ARM*. See [http://capstone-engine.org/op_access.html](http://capstone-engine.org/op_access.html).
+**Update**: 
+
+- This proposal was already done for *X86* & *ARM*. See [http://capstone-engine.org/op_access.html](http://capstone-engine.org/op_access.html).
+
+- We figured out the way to generate the desired mapping table automatically, but still need helps to verify the correctness of them. [Contact us](http://capstone-engine.org/contact.html) if you are willing to help.
 
 ----
 
@@ -44,6 +48,6 @@ which means the first operand (`EAX`) is *read & written*, the second operand (`
 
 ---
 
-**The question is: how to have this mapping table? Unfortunately, the only answer is that we have to manually fill in the table for each single register. And to be complete, this must be done for all the 8 architectures supported by Capstone**.
+**The question is: how to have this mapping table? Unfortunately, the only answer is that we have to manually fill in the table for every single instruction. And to be complete, this must be done for all the 8 architectures supported by Capstone**.
 
 **This is a lot of labor hard work, so if you can and are willing to help to make this API, please [contact us](http://capstone-engine.org/contact.html)**.
