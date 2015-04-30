@@ -2,7 +2,7 @@
 
 - This proposal was already done for *X86* & *ARM*. See [http://capstone-engine.org/op_access.html](http://capstone-engine.org/op_access.html).
 
-- We figured out the way to generate the desired mapping table automatically, but still need helps to verify the correctness of them. [Contact us](http://capstone-engine.org/contact.html) if you are willing to help.
+- We figured out the way to generate the desired mapping table automatically, but still need to verify the correctness of them. [Contact us](http://capstone-engine.org/contact.html) if you are willing to help.
 
 ----
 
