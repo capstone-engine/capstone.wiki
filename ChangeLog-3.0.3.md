@@ -10,7 +10,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add `test_iter` to MSVC project.
 
 **X86**:
-- All shifted instructions (SHL, SHR, SAL, SAR, RCL, RCR, ROL, ROR) now support $1 as first operand in AT&T syntax (so we have `rcll $1, %edx` instead of `rcll %edx`)
+- All shifted instructions (*SHL*, *SHR*, *SAL*, *SAR*, *RCL*, *RCR*, *ROL*, *ROR*) now support $1 as first operand in *AT&T* syntax (so we have `rcll $1, %edx` instead of `rcll %edx`)
 - *cmpxchg16b* is a valid instruction with *LOCK* prefix.
 - Fixed a segfault on the input of `0xF3`.
 
