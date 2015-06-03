@@ -35,6 +35,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Sanity check for the input size for *MIPS64* mode.
 
 **Arm**:
+- Fixed a memory corruption bug on `IT` instruction.
 - *BLX* instruction modifies *PC* & *LR* registers.
 - Remove bogus instructions *ASRS*, *LSRS*, *SUBS* and *MOVS*.
 - Update core with *2* instructions added.
