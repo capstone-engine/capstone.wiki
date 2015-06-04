@@ -43,6 +43,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Add *lshift* field to *arm_op_mem*.
 
 **Python**:
+- `setup.py` supports option `--user` to allows to install for local usage.
 - Properly handle the destruction of *Cs* object in the case the shared library was already unloaded.
 - *X86Op.avx_zero_mask* now has *c_bool* type, not *c_uint8* type.
 
