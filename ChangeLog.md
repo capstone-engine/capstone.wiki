@@ -42,6 +42,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Update core with *2* instructions added.
 - Add *lshift* field to *arm_op_mem*.
 
+**XCore**:
+- Fixed a memory corruption bug when instruction has a memory operand.
+
 **Python**:
 - `setup.py` supports option `--user` to allows to install for local usage.
 - Properly handle the destruction of *Cs* object in the case the shared library was already unloaded.
