@@ -1,0 +1,20 @@
+(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.3) for the detailed changelog of v3.0.3)
+
+NOTE: changes are listed in time order: newer changes are at the top, older changes are at the bottom.
+
+---
+
+**X86**:
+- Properly handle *AL*/*AX*/*EAX* operand for *OUT* instruction in AT&T syntax.
+- Print immediate operand in positive form in some algorithm instructions.
+- Properly decode some *SSE* instructions.
+
+**Arm**:
+- Fixed a memory corruption bug on `IT` instruction.
+
+**XCore**:
+- Fixed a memory corruption bug when instruction has a memory operand.
+
+**Python**:
+- `setup.py` supports option `--user` to allows to install for local usage.
+- Properly handle the destruction of *Cs* object in the case the shared library was already unloaded.
