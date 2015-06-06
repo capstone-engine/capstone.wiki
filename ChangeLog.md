@@ -16,6 +16,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 
 **X86**:
+- Properly handle *AL*/*AX*/*EAX* operand for *OUT* instruction in AT&T syntax.
+- Print immediate operand in positive form in some algorithm instructions.
 - Properly decode many *SSE* instructions.
 - Properly decode some instructions beginning with *f3* or *660f*, where *f3* & *66* are not prefix. 
 - Correct the size of immediate operand for instruction *CMP8i8*.
