@@ -9,6 +9,9 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Print immediate operand in positive form in some algorithm instructions.
 - Properly decode some *SSE* instructions.
 
+**PowerPC**:
+- Fixed a memory corruption bug for the engine built in DIET mode.
+
 **Arm**:
 - Fixed a memory corruption bug on `IT` instruction.
 
