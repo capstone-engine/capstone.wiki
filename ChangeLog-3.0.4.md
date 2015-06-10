@@ -6,9 +6,10 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Library**:
 - Support cross-compile for AArch64 Android.
+- Removed *osxkernel_inttypes.h* due to license issue (incompatible with BSD license).
 
 **X86**:
-- Removed *osxkernel_inttypes.h* due to license issue (incompatible with BSD license).
+
 - Properly handle *AL*/*AX*/*EAX* operand for *OUT* instruction in AT&T syntax.
 - Print immediate operand in positive form in some algorithm instructions.
 - Properly decode some *SSE* instructions.
