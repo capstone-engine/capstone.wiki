@@ -9,13 +9,17 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Removed *osxkernel_inttypes.h* due to license issue (incompatible with BSD license).
 
 **X86**:
-
+- Fix a null pointer dereference bug on handling code with special prefixes.
 - Properly handle *AL*/*AX*/*EAX* operand for *OUT* instruction in AT&T syntax.
 - Print immediate operand in positive form in some algorithm instructions.
 - Properly decode some *SSE* instructions.
 
 **PowerPC**:
+- Fixed a memory corruption bug.
 - Fixed a memory corruption bug for the engine built in DIET mode.
+
+**Mips**:
+- Fixed a memory corruption bug.
 
 **Arm**:
 - Fixed a memory corruption bug on `IT` instruction.
