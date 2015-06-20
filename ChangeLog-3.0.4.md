@@ -29,5 +29,5 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Python**:
 - Support *Virtualenv*.
-- `setup.py` supports option `--user` to allows to install for local usage.
+- `setup.py` supports option `--user` if not in a virtualenv to allow for local usage.
 - Properly handle the destruction of *Cs* object in the case the shared library was already unloaded.
