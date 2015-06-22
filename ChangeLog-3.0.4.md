@@ -5,7 +5,8 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Library**:
-- Support cross-compile for AArch64 Android.
+- Improve cross-compile for Android using Android NDK.
+- Support cross-compile for AArch64 Android (with Linux GCC).
 - Removed *osxkernel_inttypes.h* due to license issue (incompatible with BSD license).
 
 **X86**:
@@ -19,6 +20,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Fixed a memory corruption bug for the engine built in DIET mode.
 
 **Mips**:
+- Fixed instruction ID of SUBU instruction.
 - Fixed a memory corruption bug.
 
 **Arm**:
