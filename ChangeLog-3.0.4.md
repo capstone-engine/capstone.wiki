@@ -8,6 +8,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Improve cross-compile for Android using Android NDK.
 - Support cross-compile for AArch64 Android (with Linux GCC).
 - Removed *osxkernel_inttypes.h* due to license issue (incompatible with BSD license).
+- Now it is possible to compile with CC having a space inside (such as "*ccache gcc*")
 
 **X86**:
 - Fix a null pointer dereference bug on handling code with special prefixes.
