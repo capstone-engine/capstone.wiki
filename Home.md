@@ -31,7 +31,7 @@ After installation, find in tutorials below how to write your reverse & analysis
 ---
 ### Miscellaneous
 
-- List of architectures supported by Capstone.
+- [List of architectures supported by Capstone](http://capstone-engine.github.io/arch.html).
 
 - [Build a compact engine with only selected architectures](http://capstone-engine.github.io/compile.html)
 
