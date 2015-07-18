@@ -13,5 +13,49 @@ Next major version **4.0** (under development, in the [next branch](https://gith
 
 - [Capstone 4.0 - new API on explicit registers](https://github.com/aquynh/capstone/wiki/Capstone-4.0---New-API-to-provide-explicit-registers)
 
+---
+### Programming
 
+After installation, find in tutorials below how to write your reverse & analysis tools based on Capstone using your favorite programming languages.
 
+- [Programming with C language](lang_c.html).
+
+- [Programming with Python language](lang_python.html).
+
+- [Programming with Java language](lang_java.html).
+
+- [Retrieve access information of instruction operands](op_access.html).
+
+- [Customize instruction mnemonics at run-time](mnemonic.html).
+
+### Miscellaneous
+
+- List of architectures supported by Capstone.
+
+- [Build a compact engine with only selected architectures](compile.html)
+
+  This documentation explains how to build a more compact engine with only selected architectures. A smaller library is useful when we want to embed Capstone in special environments such as firmware or OS kernel driver.
+
+- [Build "diet" engine to further slim down its size](diet.html)
+
+  To make an even smaller engine, version 2.1 presents a *diet* mode, in which non-critical data is removed. Combined with the method of building only selected architectures above, Capstone binary size can be reduced up to 50% in some cases, make it easier than ever for embedding purpose.
+
+- [Build embedded engine for firmware/OS kernel](embed.html)
+
+  Embedding Capstone requires a special engine, built by special methods. This documentation introduces necessary steps to compile the engine & program your code towards this target.
+
+- [Build X86-reduce engine for firmware/OS kernel](x86reduce.html)
+
+  This introduces the compile-time option named *X86-reduce* to make X86 engine of Capstone to be *~60% smaller*, to just *around 100KB*.
+
+- [SKIPDATA mode](skipdata.html)
+
+  This introduces the *SKIPDATA* mode to let Capstone keeps disassembling even when it encounters broken instruction, which is most likely data mixed inside the input.
+
+- [Iteration disassembling](iteration.html)
+
+  This explains how to use the API *cs_disasm_iter* to quickly iterates all the instructions in the input buffer using a memory cache provided by user.
+
+- [Beyond LLVM](beyond_llvm.html)
+
+  A part of Capstone is built with LLVM code. However, Capstone is not just LLVM, but superior because it is designed & implemented towards disassembling for security purpose.
