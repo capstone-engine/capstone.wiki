@@ -28,6 +28,7 @@ After installation, find in tutorials below how to write your reverse & analysis
 
 - [Customize instruction mnemonics at run-time](mnemonic.html).
 
+---
 ### Miscellaneous
 
 - List of architectures supported by Capstone.
