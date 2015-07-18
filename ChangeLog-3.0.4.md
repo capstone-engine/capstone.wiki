@@ -17,8 +17,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 - Properly decode some *SSE* instructions.
 
 **PowerPC**:
-- Fixed a memory corruption bug.
-- Fixed a memory corruption bug for the engine built in DIET mode.
+- Fixed some memory corruption bugs.
 
 **Mips**:
 - Fixed instruction ID of SUBU instruction.
@@ -32,5 +31,5 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 **Python**:
 - Support *Virtualenv*.
-- `setup.py` supports option `--user` if not in a virtualenv to allow for local usage.
+- `setup.py` supports option `--user` if not in a *virtualenv* to allow for local usage.
 - Properly handle the destruction of *Cs* object in the case the shared library was already unloaded.
