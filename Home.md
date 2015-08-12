@@ -11,6 +11,8 @@
 
 Next major version **4.0** (under development, in the [next branch](https://github.com/aquynh/capstone/tree/next))
 
+- [ChangeLog](https://github.com/aquynh/capstone/wiki/ChangeLog)
+
 - [Capstone 4.0 - new API on explicit registers](https://github.com/aquynh/capstone/wiki/Capstone-4.0---New-API-to-provide-explicit-registers)
 
 ---
