@@ -1,4 +1,4 @@
-(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.3) for the detailed changelog of v3.0.3)
+(Look [here](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.4) for the detailed changelog of v3.0.4)
 
 This page details all the changes in the [**next**](https://github.com/aquynh/capstone/tree/next) branch, against the **master** branch. This *next* branch will become the _next version_, and will be merged into the *master* branch when next version is released.
 
@@ -16,6 +16,7 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 
 
 **X86**:
+- Support new syntax *CS_OPT_SYNTAX_MASM* (see this [Python sample](https://gist.github.com/aquynh/295289cd96866a1e3bab)).
 - Properly handle *AL*/*AX*/*EAX* operand for *OUT* instruction in AT&T syntax.
 - Print immediate operand in positive form in some algorithm instructions.
 - Properly decode many *SSE* instructions.
