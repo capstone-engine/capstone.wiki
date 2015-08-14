@@ -1,10 +1,10 @@
 ### ChangeLog
 
+- [ChangeLog 3.0.5 - to be released](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.5)
+
 - [ChangeLog 3.0.4](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.4)
 
 - [ChangeLog 3.0.3](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.3)
-
-- [ChangeLog 3.0.2](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.2)
 
 ---
 ### Next branch
