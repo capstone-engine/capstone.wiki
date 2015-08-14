@@ -5,4 +5,11 @@ NOTE: changes are listed in time order: newer changes are at the top, older chan
 ---
 
 **Library**:
-- Allow to build Capstone in pkgsrc for FreeBSD and DragonflyBSD (#429).
+- Allow to build Capstone in *pkgsrc* for FreeBSD and DragonflyBSD (#429).
+
+**X86**:
+- Print selector part of *FARJMP/FARCALL* in positive form (#448).
+- Add the (missing) registers read/write by *LOOP** instructions (#449, #451).
+
+**Sparc**:
+- Fixed memory corruption bug on *POPC* instruction (#426).
