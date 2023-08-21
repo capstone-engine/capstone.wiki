@@ -1,4 +1,4 @@
-## Version changing
+## Step 1: Version changing
 
 Change version in following path:
 
@@ -45,4 +45,11 @@ CS_API_MINOR = 0
 CS_VERSION_MAJOR = CS_API_MAJOR
 CS_VERSION_MINOR = CS_API_MINOR
 CS_VERSION_EXTRA = 0
+```
+
+## Step 2: Update binding const
+
+```bash
+cd bindings
+python3 const_generator.py all
 ```
