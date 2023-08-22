@@ -1,6 +1,8 @@
-## Step 1: Version changing
+## Step 1: Update version
 
 Change version in following path:
+
+* `CMakeLists.txt`
 
 * `pkgconfig.mk`
 
