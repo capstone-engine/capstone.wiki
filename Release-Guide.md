@@ -56,13 +56,7 @@ cd bindings
 python3 const_generator.py all
 ```
 
-## Step 3: Update the changelog
-
-```
-./ChangeLog
-```
-
-## Step 4: Run tests manually
+## Step 3: Run tests manually
 
 - Ensure the CI on the release branch is all green
 - Go to own fork
@@ -70,12 +64,15 @@ python3 const_generator.py all
 - Goto: `Actions` -> `workflows` -> `RELEASE BUILD ...` and run it.
 - Ensure it is green.
 
-## Step 5: Do release
+
+## Step 4: Do release
 
 - Draft release message
-...
+- Update the changelog
+- Release the version
 
-## Step 6: After release
+
+## Step 5: After release
 
 - If this was a major release, increment version numbers as above in the `next` branch (e.g. for a major release: v5, `next` should have `CS_API_MAJOR 6` and `CS_NEXT_VERSION 7`).
 - Close milestone associated with release version (move all the open issues to the next one).
