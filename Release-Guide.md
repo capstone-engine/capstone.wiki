@@ -22,7 +22,7 @@ PKG_TAG = post1
 
 ```c
 // Capstone API version
-#define CS_API_MAJOR 5
+#define CS_API_MAJOR 6
 #define CS_API_MINOR 0
 
 // Version for bleeding edge code of the Github's "next" branch.
@@ -61,3 +61,20 @@ python3 const_generator.py all
 ```
 ./ChangeLog
 ```
+
+## Step 4: Run tests manually
+
+- Ensure the CI on the release branch is all green
+- Go to own fork
+- Ensure the release branch is the default branch (otherwise we cannot trigger workflows manually).
+- Goto: `Actions` -> `workflows` -> `RELEASE BUILD ...` and run it.
+- Ensure it is green.
+
+## Step 5: Do release
+
+- Draft release message
+...
+
+## Step 6: After release
+
+Increment version numbers as above in the `next` branch.
