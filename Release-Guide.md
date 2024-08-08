@@ -55,3 +55,9 @@ CS_VERSION_EXTRA = 0
 cd bindings
 python3 const_generator.py all
 ```
+
+## Step 3: Update the changelog
+
+```
+./ChangeLog
+```
