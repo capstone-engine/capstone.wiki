@@ -64,13 +64,19 @@ python3 const_generator.py all
 - Goto: `Actions` -> `workflows` -> `RELEASE BUILD ...` and run it.
 - Ensure it is green.
 
-
-## Step 4: Do release
-
+## Step 4: Prepare release
 - Draft release message
 - Update the changelog
-- Release the version
 
+## Step 4: Do pre-release
+
+- Add the `<version>-pre` tag
+- Crate a pre-release
+- Ensure pypip uploads work as expected.
+- If something fails, delete tag, push/merge fix, start again
+
+- Assign `<version>` tag
+- Create full release.
 
 ## Step 5: After release
 
