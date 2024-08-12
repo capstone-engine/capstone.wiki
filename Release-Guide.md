@@ -70,10 +70,10 @@ python3 const_generator.py all
 
 ## Step 4: Do pre-release
 
-- Add the `<version>-pre` tag
+- Add the `<version>-pre0` tag
 - Crate a pre-release
 - Ensure pypip uploads work as expected.
-- If something fails, delete tag, push/merge fix, start again
+- If something fails, delete tag, push/merge fix, start again with incremented `<version>-preX` tag.
 
 - Assign `<version>` tag
 - Create full release.
