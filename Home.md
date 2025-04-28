@@ -1,55 +1,64 @@
- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6KajqLTWHtTo6IGAvWSrRetJU_fCTeLJGg&s" alt="Our Team / Project">
+### ChangeLog
 
-  <h1>We're a small team building open-source for everyone</h1>
+- [ChangeLog 3.0.5 - to be released](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.5)
 
-  <p>Hey! We're 9 developers and designers building something we believe in — free, open tools made to help real people.</p>
-  <p>We've been working on this project in our spare time, late at night, on weekends. It's grown into something bigger than we ever expected.</p>
-  <p>But now... we're hitting a wall.</p>
+- [ChangeLog 3.0.4](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.4)
 
-  <h1>💸 Why we need help</h1>
+- [ChangeLog 3.0.3](https://github.com/aquynh/capstone/wiki/ChangeLog-3.0.3)
 
-  <p>Hosting, tools, testing — it all costs. And right now, we're running on passion alone. Some of us are burning out. Some are considering dropping out just to stay afloat.</p>
-  <p>We don't want that. We want to keep building. For you. For everyone.</p>
+---
+### Next branch
 
-  <h1> Support us if you can</h1>
+Next major version **4.0** (under development, in the [next branch](https://github.com/aquynh/capstone/tree/next))
 
-  <p>If our project helped you — or if you just believe in open-source — please consider supporting us.</p>
-  
-# ❤️ Support Our Open-Source Project
+- [ChangeLog](https://github.com/aquynh/capstone/wiki/ChangeLog)
 
-## Bitcoin (BTC)
-**Address:**  
-`bc1qm0mwdqqnflahn5rvjzhwexdpg7ehqcmv6nz6ve`
+- [Capstone 4.0 - new API on explicit registers](https://github.com/aquynh/capstone/wiki/Capstone-4.0---New-API-to-provide-explicit-registers)
 
-## Ethereum (ETH)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+---
+### Programming
 
-## USDT (TRC20)
-**Address:**  
-`TSbcfj5jbjsjhtGYoStynS6sQHVkYcgxCn`
+After installation, find in tutorials below how to write your reverse & analysis tools based on Capstone using your favorite programming languages.
 
-## USDT (ERC20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+- [Programming with C language](http://capstone-engine.github.io/lang_c.html).
 
-## BNB Smart Chain (BEP20)
-**Address:**  
-`0x55e210c2e4E59F3Ff61d80d326922a7c899D1600`
+- [Programming with Python language](http://capstone-engine.github.io/lang_python.html).
 
-## Litecoin (LTC)
-**Address:**  
-`LhtaLLebncPRBSQFHLqYL1xvEe6Lo7x891`
+- [Programming with Java language](http://capstone-engine.github.io/lang_java.html).
 
-## Solana (SOL)
-**Address:**  
-`2xmmxL8DPNu5dUH84iBWTGXFRbWmUc1fp8L4YEx7bLRZ`
+- [Retrieve access information of instruction operands](http://capstone-engine.github.io/op_access.html).
 
+- [Customize instruction mnemonics at run-time](http://capstone-engine.github.io/mnemonic.html).
 
-  
-**Even a small donation helps us stay alive and keep improving. No pressure. Just thanks for being here.**
+---
+### Miscellaneous
 
-  
-<p>The Dev Team — We work for you, thank you for your support!
-</p> 
+- [List of architectures supported by Capstone](http://capstone-engine.github.io/arch.html).
 
+- [Build a compact engine with only selected architectures](http://capstone-engine.github.io/compile.html)
+
+  This documentation explains how to build a more compact engine with only selected architectures. A smaller library is useful when we want to embed Capstone in special environments such as firmware or OS kernel driver.
+
+- [Build "diet" engine to further slim down its size](http://capstone-engine.github.io/diet.html)
+
+  To make an even smaller engine, version 2.1 presents a *diet* mode, in which non-critical data is removed. Combined with the method of building only selected architectures above, Capstone binary size can be reduced up to 50% in some cases, make it easier than ever for embedding purpose.
+
+- [Build embedded engine for firmware/OS kernel](http://capstone-engine.github.io/embed.html)
+
+  Embedding Capstone requires a special engine, built by special methods. This documentation introduces necessary steps to compile the engine & program your code towards this target.
+
+- [Build X86-reduce engine for firmware/OS kernel](http://capstone-engine.github.io/x86reduce.html)
+
+  This introduces the compile-time option named *X86-reduce* to make X86 engine of Capstone to be *~60% smaller*, to just *around 100KB*.
+
+- [SKIPDATA mode](http://capstone-engine.github.io/skipdata.html)
+
+  This introduces the *SKIPDATA* mode to let Capstone keeps disassembling even when it encounters broken instruction, which is most likely data mixed inside the input.
+
+- [Iteration disassembling](http://capstone-engine.github.io/iteration.html)
+
+  This explains how to use the API *cs_disasm_iter* to quickly iterates all the instructions in the input buffer using a memory cache provided by user.
+
+- [Beyond LLVM](http://capstone-engine.github.io/beyond_llvm.html)
+
+  A part of Capstone is built with LLVM code. However, Capstone is not just LLVM, but superior because it is designed & implemented towards disassembling for security purpose.
