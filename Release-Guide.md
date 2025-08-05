@@ -76,7 +76,7 @@ python3 const_generator.py all
 > [!IMPORTANT]
 > The Actions triggering on `release created` won't run if the release was saved as Draft Release and then published.
 >
-> This means: **Do not** write and save ad Draft Release to publish it later. No binaries will be built.
+> This means: **Do not** write and save a Draft Release to publish it later. No binaries will be built.
 >
 > Just publish it directly.
 
