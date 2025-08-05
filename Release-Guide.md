@@ -70,6 +70,16 @@ python3 const_generator.py all
 
 ## Step 4: Do pre-release
 
+> [!IMPORTANT]
+> The upload of Python wheels will only trigger if the release is created and a tag is assigned (see: https://github.com/capstone-engine/capstone/pull/2766).
+
+> [!IMPORTANT]
+> The Actions triggering on `release created` won't run if the release was saved as Draft Release and then published.
+>
+> This means: **Do not** write and save ad Draft Release to publish it later. No binaries will be built.
+>
+> Just publish it directly.
+
 - Add the `<version>-pre0` tag
 - Crate a pre-release
 - Ensure pypip uploads work as expected.
