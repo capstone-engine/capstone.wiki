@@ -46,10 +46,6 @@ python3 const_generator.py all
 ## Step 3: Run tests manually
 
 - Ensure the CI on the release branch is all green
-- Go to own fork
-- Ensure the release branch is the default branch (otherwise we cannot trigger workflows manually).
-- Goto: `Actions` -> `workflows` -> `RELEASE BUILD ...` and run it.
-- Ensure it is green.
 
 ## Step 4: Prepare release
 - Draft release
@@ -62,7 +58,7 @@ python3 const_generator.py all
 - Update `CMakeLists.txt` version
 - Update `pkgconfig.mk` version 
 
-## Step 4: Do pre-release
+## Step 5: Do release
 
 > [!IMPORTANT]
 > The upload of Python wheels will only trigger if the release is created and a tag is assigned (see: https://github.com/capstone-engine/capstone/pull/2766).
@@ -82,7 +78,7 @@ python3 const_generator.py all
 - Create release, with changelog and some highlights.
 - Publish release directly (don't make it a draft release and publish it later!).
 
-## Step 5: After release
+## Step 6: After release
 
 - If this was a major release, increment version numbers as above in the `next` branch (e.g. for a major release: v5, `next` should have `CS_API_MAJOR 6` and `CS_NEXT_VERSION 7`).
 - Close milestone associated with release version (move all the open issues to the next one).
