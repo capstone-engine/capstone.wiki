@@ -43,20 +43,24 @@ cd bindings
 python3 const_generator.py all
 ```
 
-## Step 3: Run tests manually
+## Step 3: Check tests
 
 - Ensure the CI on the release branch is all green
 
 ## Step 4: Prepare release
-- Draft release
+
 - Update `Changelog` 
   - Go to: Create new release
   - Select branch
   - In "Tag" select "Create new tag" (it won't actually be created).
   - Generate release notes and copy them to the `Changelog` file.
   - Return from page without creating the release (that is done later).
-- Update `CMakeLists.txt` version
-- Update `pkgconfig.mk` version 
+- Update version as above:
+  - Update `CMakeLists.txt` version
+  - Update `pkgconfig.mk` version
+- Update binding constants.
+- Open PR with all these changes.
+- Merge after review was done.
 
 ## Step 5: Do release
 
