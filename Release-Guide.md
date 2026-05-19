@@ -65,8 +65,16 @@ python3 const_generator.py all
 - Ensure it is green.
 
 ## Step 4: Prepare release
-- Draft release message
-- Update the changelog
+- Draft release
+- Update `Changelog` 
+  - Go to: Create new release
+  - Select branch
+  - In "Tag" select "Create new tag" (it won't actually be created).
+  - Generate release notes and copy them to the `Changelog` file.
+  - Return from page without creating the release (that is done later).
+- Update `CMakeLists.txt` version
+- Update `pkgconfig.mk` version
+- 
 
 ## Step 4: Do pre-release
 
@@ -80,13 +88,13 @@ python3 const_generator.py all
 >
 > Just publish it directly.
 
-- Add the `<version>-pre0` tag
-- Crate a pre-release
-- Ensure pypip uploads work as expected.
-- If something fails, delete tag, push/merge fix, start again with incremented `<version>-preX` tag.
-
-- Assign `<version>` tag
-- Create full release.
+- Create tag
+  - Locally run `git tag -s x.y.z-Extra` (example tag name of course).
+    - Tag name must be of the form `x.y.z-extra`. `-extra` is optional. Tag name should NOT start with a `v`.
+    - `-s` signs the tag. This is optional but recommended.
+  - Push tag: `git push upstream tag x.y.z-Extra`
+- Create release, with changelog and some highlights.
+- Publish release directly (don't make it a draft release and publish it later!).
 
 ## Step 5: After release
 
