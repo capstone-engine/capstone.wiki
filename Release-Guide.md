@@ -36,19 +36,6 @@ PKG_TAG = post1
 #define CS_VERSION_EXTRA 0
 ```
 
-* `bindings/python/capstone/__init__.py`
-
-```python
-# API version
-CS_API_MAJOR = 5
-CS_API_MINOR = 0
-
-# Package version
-CS_VERSION_MAJOR = CS_API_MAJOR
-CS_VERSION_MINOR = CS_API_MINOR
-CS_VERSION_EXTRA = 0
-```
-
 ## Step 2: Update binding const
 
 ```bash
@@ -73,8 +60,7 @@ python3 const_generator.py all
   - Generate release notes and copy them to the `Changelog` file.
   - Return from page without creating the release (that is done later).
 - Update `CMakeLists.txt` version
-- Update `pkgconfig.mk` version
-- 
+- Update `pkgconfig.mk` version 
 
 ## Step 4: Do pre-release
 
