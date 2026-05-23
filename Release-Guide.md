@@ -75,10 +75,10 @@ python3 const_generator.py all
 > Just publish it directly.
 
 - Create tag
-  - Locally run `git tag -s x.y.z-Extra` (example tag name of course).
-    - Tag name must be of the form `x.y.z-extra`. `-extra` is optional. Tag name should NOT start with a `v`.
+  - Locally run `git tag -s x.y.z-alpha` (example tag name of course).
+    - Tag name must be of the form `x.y.z-alpha`. `-alpha` is optional and can be any addition. Tag name should NOT start with a `v`.
     - `-s` signs the tag. This is optional but recommended.
-  - Push tag: `git push upstream tag x.y.z-Extra`
+  - Push tag: `git push upstream tag x.y.z-alpha`
 - Create release, with changelog and some highlights.
 - Publish release directly (don't make it a draft release and publish it later!).
 
