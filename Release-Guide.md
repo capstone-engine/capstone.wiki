@@ -4,6 +4,15 @@ Change version in following path:
 
 * `CMakeLists.txt`
 
+```makefile
+
+# Check if VERSION is provided externally, otherwise default to 5.0.9
+if(NOT DEFINED PROJECT_VERSION OR PROJECT_VERSION STREQUAL "")
+    set(PROJECT_VERSION "5.0.9")
+endif()
+
+```
+
 * `pkgconfig.mk`
 
 ```makefile
