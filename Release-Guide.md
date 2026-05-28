@@ -64,9 +64,10 @@ python3 const_generator.py all
   - In "Tag" select "Create new tag" (it won't actually be created).
   - Generate release notes and copy them to the `Changelog` file.
   - Return from page without creating the release (that is done later).
-- Update version as above:
-  - Update `CMakeLists.txt` version
-  - Update `pkgconfig.mk` version
+- Check version numbers as above:
+  - Check/Update `CMakeLists.txt` version
+  - Check/Update `pkgconfig.mk` version
+  - Check/Update `capstone.h` version
 - Update binding constants.
 - Open PR with all these changes.
 - Merge after review was done.
