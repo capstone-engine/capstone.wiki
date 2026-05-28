@@ -43,6 +43,10 @@ PKG_TAG = post1
 #define CS_VERSION_MAJOR CS_API_MAJOR
 #define CS_VERSION_MINOR CS_API_MINOR
 #define CS_VERSION_EXTRA 0
+
+...
+
+#define CS_VERSION_PRE_RELEASE CS_VERSION_ALPHA9
 ```
 
 ## Step 2: Update binding const
@@ -95,4 +99,5 @@ python3 const_generator.py all
 ## Step 6: After release
 
 - If this was a major release, increment version numbers as above in the `next` branch (e.g. for a major release: v5, `next` should have `CS_API_MAJOR 6` and `CS_NEXT_VERSION 7`).
+- In case of a pre-release, update `CS_VERSION_PRE_RELEASE` to the next version.
 - Close milestone associated with release version (move all the open issues to the next one).
