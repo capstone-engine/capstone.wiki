@@ -101,3 +101,4 @@ python3 const_generator.py all
 - If this was a major release, increment version numbers as above in the `next` branch (e.g. for a major release: v5, `next` should have `CS_API_MAJOR 6` and `CS_NEXT_VERSION 7`).
 - In case of a pre-release, update `CS_VERSION_PRE_RELEASE` to the next version.
 - Close milestone associated with release version (move all the open issues to the next one).
+- Update the website
