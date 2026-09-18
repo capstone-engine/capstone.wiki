@@ -46,7 +46,16 @@ PKG_TAG = post1
 
 ...
 
-#define CS_VERSION_PRE_RELEASE CS_VERSION_ALPHA9
+// The postfix version: Alpha1, Alpha2, ..., Beta1, ...
+...
+#define CS_VERSION_ALPHA11 (CS_VERSION_ALPHA | 11)
+#define CS_VERSION_ALPHA12 (CS_VERSION_ALPHA | 12)
+// ADD NEW VERSION HERE.
+// If the current release is ALPHA12, add ALPHA12.
+
+// This is updated after the release is done.
+// So the next branch always has CS_VERSION_PRE_RELEASE set to the next release.
+#define CS_VERSION_PRE_RELEASE CS_VERSION_ALPHA11
 ```
 
 ## Step 2: Update binding const
